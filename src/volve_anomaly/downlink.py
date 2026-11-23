@@ -64,7 +64,7 @@ def detect_downlinks(df: pd.DataFrame, drop_bar: float = 15.0, max_minutes: floa
 
 def downlink_mask(df: pd.DataFrame, episodes: pd.DataFrame, pad: str = "30s") -> pd.Series:
     m = pd.Series(False, index=df.index)
-    for s, e in zip(episodes["start"], episodes["end"]):
+    for s, e in zip(episodes["start"], episodes["end"], strict=False):
         m.loc[s - pd.Timedelta(pad): e + pd.Timedelta(pad)] = True
     return m
 
@@ -76,7 +76,7 @@ def match_to_messages(episodes: pd.DataFrame, messages: pd.DataFrame, period: tu
     dlk = messages[messages["text"].str.contains(r"\bDLK\b", regex=True)]
     dlk = dlk[(dlk["time"] >= period[0]) & (dlk["time"] <= period[1])]
     ep_hit = [((dlk["time"] >= s - tol) & (dlk["time"] <= e + tol)).any()
-              for s, e in zip(episodes["start"], episodes["end"])]
+              for s, e in zip(episodes["start"], episodes["end"], strict=False)]
     msg_hit = [((episodes["start"] - tol <= t) & (episodes["end"] + tol >= t)).any()
                for t in dlk["time"]]
     return {

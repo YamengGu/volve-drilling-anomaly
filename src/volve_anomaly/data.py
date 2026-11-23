@@ -46,7 +46,13 @@ def to_field_units(raw: pd.DataFrame) -> pd.DataFrame:
     out = pd.DataFrame(index=raw.index)
     for si, (name, factor, _) in UNITS.items():
         out[name] = raw[si].astype("float64") * factor
-    out["rig_state"] = raw["rig_state_rig"].astype("int8")  # rig-reported state
+    if (raw["rig_state_rig"] > 0).any():
+        # Baker Hughes wells carry the rig's own activity code: use it
+        out["rig_state"] = raw["rig_state_rig"].astype("int8")
+    else:
+        # SLB / Geoservices wells have no rig code: use the rule-based state
+        # DrillDash derives from surface channels (same state numbering)
+        out["rig_state"] = raw["rig_state"].astype("int8")
     return out
 
 
@@ -104,8 +110,22 @@ def load_messages(path: str | Path = "data/raw/F-1C_messages.json") -> pd.DataFr
     return m[["time", "md", "text"]].sort_values("time").reset_index(drop=True)
 
 
-def load_well(raw_dir: str | Path = "data/raw", freq: str = "5s") -> pd.DataFrame:
-    raw = load_raw(Path(raw_dir) / "F-1C_drilling.parquet")
+WELLS = {
+    "F-1C": "NO 15/9-F-1 C (Baker Hughes, 2013, 8½in section)",
+    "F-5": "NO 15/9-F-5 (SLB/Geoservices, 2007, top-hole section)",
+}
+# F-5 was logged every ~4.9 s, so ~9% of 5-s bins are empty; bridging one
+# empty bin stops those gaps from splitting every stand into fragments.
+FILL_EMPTY_BINS = {"F-1C": 0, "F-5": 1}
+
+
+def load_well(raw_dir: str | Path = "data/raw", well: str = "F-1C", freq: str = "5s") -> pd.DataFrame:
+    raw = load_raw(Path(raw_dir) / f"{well}_drilling.parquet")
     df = regularize(to_field_units(raw), freq)
+    k = FILL_EMPTY_BINS.get(well, 0)
+    if k:
+        empty = df["spp_bar"].isna()
+        df[CHANNELS] = df[CHANNELS].ffill(limit=k)
+        df["rig_state"] = (df["rig_state"].where(~empty).ffill(limit=k).fillna(0).astype("int8"))
     df["segment"] = drilling_segments(df)
     return df

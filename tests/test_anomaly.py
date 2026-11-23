@@ -121,3 +121,14 @@ def test_sensor_qc_learns_limits_and_flags_freeze():
     frozen.iloc[2000:2100, frozen.columns.get_loc("torque_knm")] = frozen.torque_knm.iloc[2000]
     flags = qc.score(frozen)
     assert flags.iloc[2000:2100].max() == 1 and flags.iloc[:1990].max() == 0
+
+
+def test_wilson_interval_and_poisson_rate_ci():
+    sys.path.insert(0, str(ROOT / "scripts"))
+    from run_benchmark import poisson_rate_ci, wilson
+
+    lo, hi = wilson(15, 30)
+    assert lo < 50 < hi and hi - lo == pytest.approx(33.6, abs=1)
+    assert wilson(30, 30)[1] == 100.0
+    lo, hi = poisson_rate_ci(0, 12)
+    assert lo == 0 and hi == pytest.approx(3.69, abs=0.01)

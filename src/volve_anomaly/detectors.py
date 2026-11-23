@@ -111,10 +111,11 @@ class ResidualEWMA:
     # window / guard / half-life were chosen by injecting faults into the
     # *calibration* period only (see README); the test period was not used
     def __init__(self, window="3h", guard="30min", refit="10min", halflife="3min",
-                 min_train: int = 360, exclude_z: float | None = 4.0):
+                 min_train: int = 360, exclude_z: float | None = 4.0, op_guard: bool = True):
         self.window, self.guard, self.refit = pd.Timedelta(window), pd.Timedelta(guard), pd.Timedelta(refit)
         self.halflife, self.min_train = pd.Timedelta(halflife), min_train
         self.exclude_z = np.inf if exclude_z is None else exclude_z
+        self.op_guard = op_guard
 
     @staticmethod
     def _features(df):
@@ -136,7 +137,7 @@ class ResidualEWMA:
         t0 = d.index[0]
         refit_times = pd.date_range(t0, d.index[-1] + self.refit, freq=self.refit)
         for ch, cols in self.inputs.items():
-            for a, b in zip(refit_times[:-1], refit_times[1:]):
+            for a, b in zip(refit_times[:-1], refit_times[1:], strict=False):
                 pred_rows = d.loc[a: b - pd.Timedelta("1ns")]
                 if pred_rows.empty:
                     continue
@@ -155,7 +156,7 @@ class ResidualEWMA:
                 # operating-point guard: if the driller has moved flow or RPM
                 # outside what the window has seen, the regression would be
                 # extrapolating, so withhold the score until it has re-learned
-                for c in self.guarded:
+                for c in (self.guarded if self.op_guard else []):
                     lo, hi = train[c].min(), train[c].max()
                     span = self.op_margin * max(abs(lo), abs(hi))
                     ok &= pred_rows[c].between(lo - span, hi + span)

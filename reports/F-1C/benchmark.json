@@ -1,6 +1,9 @@
 {
+  "ablation": {
+    "none": "full method"
+  },
   "data": {
-    "well": "NO 15/9-F-1 C",
+    "well": "NO 15/9-F-1 C (Baker Hughes, 2013, 8\u00bdin section)",
     "steady_drilling_hours_total": 46.6,
     "calibration_hours": 19.4,
     "test_hours": 23.7,
@@ -75,6 +78,158 @@
       "sensor_freeze": 100.0,
       "sensor_spikes": 37.0,
       "overall": 70.6
+    }
+  },
+  "recall_95ci_wilson": {
+    "Rolling z-score": {
+      "washout": [
+        0.6,
+        16.7
+      ],
+      "pack_off": [
+        -0.0,
+        11.4
+      ],
+      "plugged_nozzle": [
+        0.6,
+        16.7
+      ],
+      "torque_buildup": [
+        5.3,
+        29.7
+      ],
+      "sensor_freeze": [
+        0.6,
+        16.7
+      ],
+      "sensor_spikes": [
+        3.5,
+        25.6
+      ],
+      "overall": [
+        3.0,
+        9.9
+      ]
+    },
+    "Isolation Forest": {
+      "washout": [
+        -0.0,
+        11.4
+      ],
+      "pack_off": [
+        -0.0,
+        11.4
+      ],
+      "plugged_nozzle": [
+        -0.0,
+        11.4
+      ],
+      "torque_buildup": [
+        -0.0,
+        11.4
+      ],
+      "sensor_freeze": [
+        -0.0,
+        11.4
+      ],
+      "sensor_spikes": [
+        -0.0,
+        11.4
+      ],
+      "overall": [
+        0.0,
+        2.1
+      ]
+    },
+    "Residual model + EWMA": {
+      "washout": [
+        59.1,
+        88.2
+      ],
+      "pack_off": [
+        48.8,
+        80.8
+      ],
+      "plugged_nozzle": [
+        66.4,
+        92.7
+      ],
+      "torque_buildup": [
+        42.3,
+        75.4
+      ],
+      "sensor_freeze": [
+        5.3,
+        29.7
+      ],
+      "sensor_spikes": [
+        1.8,
+        21.3
+      ],
+      "overall": [
+        43.9,
+        58.3
+      ]
+    },
+    "Sensor QC rules": {
+      "washout": [
+        -0.0,
+        11.4
+      ],
+      "pack_off": [
+        -0.0,
+        11.4
+      ],
+      "plugged_nozzle": [
+        -0.0,
+        11.4
+      ],
+      "torque_buildup": [
+        -0.0,
+        11.4
+      ],
+      "sensor_freeze": [
+        88.6,
+        100.0
+      ],
+      "sensor_spikes": [
+        19.2,
+        51.2
+      ],
+      "overall": [
+        16.8,
+        28.8
+      ]
+    },
+    "Residual + QC (full system)": {
+      "washout": [
+        59.1,
+        88.2
+      ],
+      "pack_off": [
+        48.8,
+        80.8
+      ],
+      "plugged_nozzle": [
+        66.4,
+        92.7
+      ],
+      "torque_buildup": [
+        42.3,
+        75.4
+      ],
+      "sensor_freeze": [
+        88.6,
+        100.0
+      ],
+      "sensor_spikes": [
+        21.9,
+        54.5
+      ],
+      "overall": [
+        63.5,
+        76.7
+      ]
     }
   },
   "process_fault_recall_by_size_pct": {
@@ -181,6 +336,28 @@
     "Residual model + EWMA": 1.52,
     "Sensor QC rules": 0.0,
     "Residual + QC (full system)": 1.52
+  },
+  "false_alarms_per_12h_clean_test_95ci": {
+    "Rolling z-score": [
+      0.01,
+      2.82
+    ],
+    "Isolation Forest": [
+      0.0,
+      1.87
+    ],
+    "Residual model + EWMA": [
+      0.31,
+      4.44
+    ],
+    "Sensor QC rules": [
+      0.0,
+      1.87
+    ],
+    "Residual + QC (full system)": [
+      0.31,
+      4.44
+    ]
   },
   "false_alarms_per_12h_clean_test_if_downlinks_not_recognised": {
     "Rolling z-score": 2.0,

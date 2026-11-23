@@ -22,7 +22,7 @@ def alarms_from_score(score: pd.Series, threshold: float, persist: int = 3,
         return pd.DataFrame(columns=["start", "end"])
     t = fired[fired].index
     starts, ends = [t[0]], []
-    for prev, cur in zip(t[:-1], t[1:]):
+    for prev, cur in zip(t[:-1], t[1:], strict=False):
         if cur - prev > pd.Timedelta(merge_gap):
             ends.append(prev)
             starts.append(cur)

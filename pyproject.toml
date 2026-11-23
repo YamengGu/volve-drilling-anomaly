@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "volve-drilling-anomaly"
+version = "1.0.0"
+description = "Anomaly detection in real-time drilling data from Equinor's Volve field"
+authors = [{ name = "Yameng Gu" }]
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = ["pandas>=2.2", "numpy>=1.26", "pyarrow>=14", "scikit-learn>=1.4", "scipy>=1.11", "matplotlib>=3.8"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "ruff>=0.6"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]
+# scripts/tests add src/ to sys.path before importing the package
+ignore = ["E402"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

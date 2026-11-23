@@ -1,0 +1,866 @@
+trial,detector,kind,detected,delay_min,channel,magnitude,start
+0,Rolling z-score,torque_buildup,False,,torque_knm,0.3174499965861691,2007-12-19 17:00:25+00:00
+0,Rolling z-score,plugged_nozzle,False,,spp_bar,0.09214883401940817,2007-12-20 04:56:05+00:00
+0,Rolling z-score,sensor_spikes,False,,spp_bar,4.0,2007-12-19 19:49:25+00:00
+0,Rolling z-score,sensor_freeze,False,,torque_knm,0.0,2007-12-20 06:49:40+00:00
+0,Rolling z-score,washout,False,,spp_bar,0.1418471623936054,2007-12-19 15:26:15+00:00
+0,Rolling z-score,pack_off,False,,spp_bar+torque_knm,0.08759855085693985,2007-12-20 00:53:00+00:00
+0,Isolation Forest,torque_buildup,False,,torque_knm,0.3174499965861691,2007-12-19 17:00:25+00:00
+0,Isolation Forest,plugged_nozzle,True,0.0,spp_bar,0.09214883401940817,2007-12-20 04:56:05+00:00
+0,Isolation Forest,sensor_spikes,False,,spp_bar,4.0,2007-12-19 19:49:25+00:00
+0,Isolation Forest,sensor_freeze,False,,torque_knm,0.0,2007-12-20 06:49:40+00:00
+0,Isolation Forest,washout,False,,spp_bar,0.1418471623936054,2007-12-19 15:26:15+00:00
+0,Isolation Forest,pack_off,True,0.16666666666666666,spp_bar+torque_knm,0.08759855085693985,2007-12-20 00:53:00+00:00
+0,Residual model + EWMA,torque_buildup,False,,torque_knm,0.3174499965861691,2007-12-19 17:00:25+00:00
+0,Residual model + EWMA,plugged_nozzle,False,,spp_bar,0.09214883401940817,2007-12-20 04:56:05+00:00
+0,Residual model + EWMA,sensor_spikes,False,,spp_bar,4.0,2007-12-19 19:49:25+00:00
+0,Residual model + EWMA,sensor_freeze,False,,torque_knm,0.0,2007-12-20 06:49:40+00:00
+0,Residual model + EWMA,washout,True,23.333333333333332,spp_bar,0.1418471623936054,2007-12-19 15:26:15+00:00
+0,Residual model + EWMA,pack_off,True,2.0,spp_bar+torque_knm,0.08759855085693985,2007-12-20 00:53:00+00:00
+0,Sensor QC rules,torque_buildup,False,,torque_knm,0.3174499965861691,2007-12-19 17:00:25+00:00
+0,Sensor QC rules,plugged_nozzle,False,,spp_bar,0.09214883401940817,2007-12-20 04:56:05+00:00
+0,Sensor QC rules,sensor_spikes,True,0.6666666666666666,spp_bar,4.0,2007-12-19 19:49:25+00:00
+0,Sensor QC rules,sensor_freeze,False,,torque_knm,0.0,2007-12-20 06:49:40+00:00
+0,Sensor QC rules,washout,False,,spp_bar,0.1418471623936054,2007-12-19 15:26:15+00:00
+0,Sensor QC rules,pack_off,False,,spp_bar+torque_knm,0.08759855085693985,2007-12-20 00:53:00+00:00
+0,Residual + QC (full system),torque_buildup,False,,torque_knm,0.3174499965861691,2007-12-19 17:00:25+00:00
+0,Residual + QC (full system),plugged_nozzle,False,,spp_bar,0.09214883401940817,2007-12-20 04:56:05+00:00
+0,Residual + QC (full system),sensor_spikes,True,0.6666666666666666,spp_bar,4.0,2007-12-19 19:49:25+00:00
+0,Residual + QC (full system),sensor_freeze,False,,torque_knm,0.0,2007-12-20 06:49:40+00:00
+0,Residual + QC (full system),washout,True,23.333333333333332,spp_bar,0.1418471623936054,2007-12-19 15:26:15+00:00
+0,Residual + QC (full system),pack_off,True,2.0,spp_bar+torque_knm,0.08759855085693985,2007-12-20 00:53:00+00:00
+1,Rolling z-score,sensor_freeze,False,,spp_bar,0.0,2007-12-20 04:40:05+00:00
+1,Rolling z-score,washout,False,,spp_bar,0.06147760085302194,2007-12-20 07:05:35+00:00
+1,Rolling z-score,plugged_nozzle,False,,spp_bar,0.07412268555474341,2007-12-19 16:41:05+00:00
+1,Rolling z-score,pack_off,False,,spp_bar+torque_knm,0.10356039612636485,2007-12-19 21:08:25+00:00
+1,Rolling z-score,sensor_spikes,False,,spp_bar,5.0,2007-12-19 18:27:55+00:00
+1,Rolling z-score,torque_buildup,False,,torque_knm,0.3521271021773913,2007-12-19 23:20:50+00:00
+1,Isolation Forest,sensor_freeze,True,12.083333333333334,spp_bar,0.0,2007-12-20 04:40:05+00:00
+1,Isolation Forest,washout,False,,spp_bar,0.06147760085302194,2007-12-20 07:05:35+00:00
+1,Isolation Forest,plugged_nozzle,False,,spp_bar,0.07412268555474341,2007-12-19 16:41:05+00:00
+1,Isolation Forest,pack_off,False,,spp_bar+torque_knm,0.10356039612636485,2007-12-19 21:08:25+00:00
+1,Isolation Forest,sensor_spikes,False,,spp_bar,5.0,2007-12-19 18:27:55+00:00
+1,Isolation Forest,torque_buildup,False,,torque_knm,0.3521271021773913,2007-12-19 23:20:50+00:00
+1,Residual model + EWMA,sensor_freeze,False,,spp_bar,0.0,2007-12-20 04:40:05+00:00
+1,Residual model + EWMA,washout,False,,spp_bar,0.06147760085302194,2007-12-20 07:05:35+00:00
+1,Residual model + EWMA,plugged_nozzle,False,,spp_bar,0.07412268555474341,2007-12-19 16:41:05+00:00
+1,Residual model + EWMA,pack_off,False,,spp_bar+torque_knm,0.10356039612636485,2007-12-19 21:08:25+00:00
+1,Residual model + EWMA,sensor_spikes,False,,spp_bar,5.0,2007-12-19 18:27:55+00:00
+1,Residual model + EWMA,torque_buildup,False,,torque_knm,0.3521271021773913,2007-12-19 23:20:50+00:00
+1,Sensor QC rules,sensor_freeze,True,2.25,spp_bar,0.0,2007-12-20 04:40:05+00:00
+1,Sensor QC rules,washout,False,,spp_bar,0.06147760085302194,2007-12-20 07:05:35+00:00
+1,Sensor QC rules,plugged_nozzle,False,,spp_bar,0.07412268555474341,2007-12-19 16:41:05+00:00
+1,Sensor QC rules,pack_off,False,,spp_bar+torque_knm,0.10356039612636485,2007-12-19 21:08:25+00:00
+1,Sensor QC rules,sensor_spikes,False,,spp_bar,5.0,2007-12-19 18:27:55+00:00
+1,Sensor QC rules,torque_buildup,False,,torque_knm,0.3521271021773913,2007-12-19 23:20:50+00:00
+1,Residual + QC (full system),sensor_freeze,True,2.25,spp_bar,0.0,2007-12-20 04:40:05+00:00
+1,Residual + QC (full system),washout,False,,spp_bar,0.06147760085302194,2007-12-20 07:05:35+00:00
+1,Residual + QC (full system),plugged_nozzle,False,,spp_bar,0.07412268555474341,2007-12-19 16:41:05+00:00
+1,Residual + QC (full system),pack_off,False,,spp_bar+torque_knm,0.10356039612636485,2007-12-19 21:08:25+00:00
+1,Residual + QC (full system),sensor_spikes,False,,spp_bar,5.0,2007-12-19 18:27:55+00:00
+1,Residual + QC (full system),torque_buildup,False,,torque_knm,0.3521271021773913,2007-12-19 23:20:50+00:00
+2,Rolling z-score,torque_buildup,False,,torque_knm,0.1751604293466414,2007-12-19 17:01:00+00:00
+2,Rolling z-score,sensor_spikes,False,,spp_bar,5.0,2007-12-19 18:53:05+00:00
+2,Rolling z-score,plugged_nozzle,False,,spp_bar,0.10351832046922796,2007-12-20 06:51:20+00:00
+2,Rolling z-score,sensor_freeze,False,,torque_knm,0.0,2007-12-19 21:47:30+00:00
+2,Rolling z-score,pack_off,False,,spp_bar+torque_knm,0.14010930916924835,2007-12-20 00:12:40+00:00
+2,Isolation Forest,torque_buildup,False,,torque_knm,0.1751604293466414,2007-12-19 17:01:00+00:00
+2,Isolation Forest,sensor_spikes,False,,spp_bar,5.0,2007-12-19 18:53:05+00:00
+2,Isolation Forest,plugged_nozzle,True,24.416666666666668,spp_bar,0.10351832046922796,2007-12-20 06:51:20+00:00
+2,Isolation Forest,sensor_freeze,False,,torque_knm,0.0,2007-12-19 21:47:30+00:00
+2,Isolation Forest,pack_off,True,0.0,spp_bar+torque_knm,0.14010930916924835,2007-12-20 00:12:40+00:00
+2,Residual model + EWMA,torque_buildup,False,,torque_knm,0.1751604293466414,2007-12-19 17:01:00+00:00
+2,Residual model + EWMA,sensor_spikes,False,,spp_bar,5.0,2007-12-19 18:53:05+00:00
+2,Residual model + EWMA,plugged_nozzle,False,,spp_bar,0.10351832046922796,2007-12-20 06:51:20+00:00
+2,Residual model + EWMA,sensor_freeze,False,,torque_knm,0.0,2007-12-19 21:47:30+00:00
+2,Residual model + EWMA,pack_off,True,2.25,spp_bar+torque_knm,0.14010930916924835,2007-12-20 00:12:40+00:00
+2,Sensor QC rules,torque_buildup,False,,torque_knm,0.1751604293466414,2007-12-19 17:01:00+00:00
+2,Sensor QC rules,sensor_spikes,True,1.25,spp_bar,5.0,2007-12-19 18:53:05+00:00
+2,Sensor QC rules,plugged_nozzle,False,,spp_bar,0.10351832046922796,2007-12-20 06:51:20+00:00
+2,Sensor QC rules,sensor_freeze,False,,torque_knm,0.0,2007-12-19 21:47:30+00:00
+2,Sensor QC rules,pack_off,False,,spp_bar+torque_knm,0.14010930916924835,2007-12-20 00:12:40+00:00
+2,Residual + QC (full system),torque_buildup,False,,torque_knm,0.1751604293466414,2007-12-19 17:01:00+00:00
+2,Residual + QC (full system),sensor_spikes,True,1.25,spp_bar,5.0,2007-12-19 18:53:05+00:00
+2,Residual + QC (full system),plugged_nozzle,False,,spp_bar,0.10351832046922796,2007-12-20 06:51:20+00:00
+2,Residual + QC (full system),sensor_freeze,False,,torque_knm,0.0,2007-12-19 21:47:30+00:00
+2,Residual + QC (full system),pack_off,True,2.25,spp_bar+torque_knm,0.14010930916924835,2007-12-20 00:12:40+00:00
+3,Rolling z-score,plugged_nozzle,False,,spp_bar,0.03136720199214034,2007-12-19 17:27:05+00:00
+3,Rolling z-score,sensor_spikes,False,,spp_bar,4.0,2007-12-19 21:55:45+00:00
+3,Rolling z-score,sensor_freeze,False,,torque_knm,0.0,2007-12-20 01:23:05+00:00
+3,Rolling z-score,pack_off,False,,spp_bar+torque_knm,0.04756014837098382,2007-12-20 07:27:25+00:00
+3,Rolling z-score,torque_buildup,False,,torque_knm,0.2046933174514617,2007-12-20 04:34:00+00:00
+3,Rolling z-score,washout,False,,spp_bar,0.11857231150853301,2007-12-19 15:32:35+00:00
+3,Isolation Forest,plugged_nozzle,False,,spp_bar,0.03136720199214034,2007-12-19 17:27:05+00:00
+3,Isolation Forest,sensor_spikes,False,,spp_bar,4.0,2007-12-19 21:55:45+00:00
+3,Isolation Forest,sensor_freeze,False,,torque_knm,0.0,2007-12-20 01:23:05+00:00
+3,Isolation Forest,pack_off,False,,spp_bar+torque_knm,0.04756014837098382,2007-12-20 07:27:25+00:00
+3,Isolation Forest,torque_buildup,True,21.416666666666668,torque_knm,0.2046933174514617,2007-12-20 04:34:00+00:00
+3,Isolation Forest,washout,False,,spp_bar,0.11857231150853301,2007-12-19 15:32:35+00:00
+3,Residual model + EWMA,plugged_nozzle,True,16.083333333333332,spp_bar,0.03136720199214034,2007-12-19 17:27:05+00:00
+3,Residual model + EWMA,sensor_spikes,False,,spp_bar,4.0,2007-12-19 21:55:45+00:00
+3,Residual model + EWMA,sensor_freeze,False,,torque_knm,0.0,2007-12-20 01:23:05+00:00
+3,Residual model + EWMA,pack_off,False,,spp_bar+torque_knm,0.04756014837098382,2007-12-20 07:27:25+00:00
+3,Residual model + EWMA,torque_buildup,False,,torque_knm,0.2046933174514617,2007-12-20 04:34:00+00:00
+3,Residual model + EWMA,washout,False,,spp_bar,0.11857231150853301,2007-12-19 15:32:35+00:00
+3,Sensor QC rules,plugged_nozzle,False,,spp_bar,0.03136720199214034,2007-12-19 17:27:05+00:00
+3,Sensor QC rules,sensor_spikes,True,1.5,spp_bar,4.0,2007-12-19 21:55:45+00:00
+3,Sensor QC rules,sensor_freeze,False,,torque_knm,0.0,2007-12-20 01:23:05+00:00
+3,Sensor QC rules,pack_off,False,,spp_bar+torque_knm,0.04756014837098382,2007-12-20 07:27:25+00:00
+3,Sensor QC rules,torque_buildup,False,,torque_knm,0.2046933174514617,2007-12-20 04:34:00+00:00
+3,Sensor QC rules,washout,False,,spp_bar,0.11857231150853301,2007-12-19 15:32:35+00:00
+3,Residual + QC (full system),plugged_nozzle,True,16.083333333333332,spp_bar,0.03136720199214034,2007-12-19 17:27:05+00:00
+3,Residual + QC (full system),sensor_spikes,True,1.5,spp_bar,4.0,2007-12-19 21:55:45+00:00
+3,Residual + QC (full system),sensor_freeze,False,,torque_knm,0.0,2007-12-20 01:23:05+00:00
+3,Residual + QC (full system),pack_off,False,,spp_bar+torque_knm,0.04756014837098382,2007-12-20 07:27:25+00:00
+3,Residual + QC (full system),torque_buildup,False,,torque_knm,0.2046933174514617,2007-12-20 04:34:00+00:00
+3,Residual + QC (full system),washout,False,,spp_bar,0.11857231150853301,2007-12-19 15:32:35+00:00
+4,Rolling z-score,pack_off,False,,spp_bar+torque_knm,0.09527296809161978,2007-12-20 04:56:45+00:00
+4,Rolling z-score,plugged_nozzle,False,,spp_bar,0.05950105102601348,2007-12-20 07:13:45+00:00
+4,Rolling z-score,washout,False,,spp_bar,0.10405377085094665,2007-12-19 16:51:30+00:00
+4,Rolling z-score,sensor_spikes,False,,spp_bar,5.0,2007-12-19 20:02:25+00:00
+4,Rolling z-score,sensor_freeze,False,,torque_knm,0.0,2007-12-19 18:30:40+00:00
+4,Isolation Forest,pack_off,True,0.0,spp_bar+torque_knm,0.09527296809161978,2007-12-20 04:56:45+00:00
+4,Isolation Forest,plugged_nozzle,True,3.25,spp_bar,0.05950105102601348,2007-12-20 07:13:45+00:00
+4,Isolation Forest,washout,False,,spp_bar,0.10405377085094665,2007-12-19 16:51:30+00:00
+4,Isolation Forest,sensor_spikes,False,,spp_bar,5.0,2007-12-19 20:02:25+00:00
+4,Isolation Forest,sensor_freeze,False,,torque_knm,0.0,2007-12-19 18:30:40+00:00
+4,Residual model + EWMA,pack_off,False,,spp_bar+torque_knm,0.09527296809161978,2007-12-20 04:56:45+00:00
+4,Residual model + EWMA,plugged_nozzle,True,22.166666666666668,spp_bar,0.05950105102601348,2007-12-20 07:13:45+00:00
+4,Residual model + EWMA,washout,False,,spp_bar,0.10405377085094665,2007-12-19 16:51:30+00:00
+4,Residual model + EWMA,sensor_spikes,True,0.0,spp_bar,5.0,2007-12-19 20:02:25+00:00
+4,Residual model + EWMA,sensor_freeze,False,,torque_knm,0.0,2007-12-19 18:30:40+00:00
+4,Sensor QC rules,pack_off,False,,spp_bar+torque_knm,0.09527296809161978,2007-12-20 04:56:45+00:00
+4,Sensor QC rules,plugged_nozzle,False,,spp_bar,0.05950105102601348,2007-12-20 07:13:45+00:00
+4,Sensor QC rules,washout,False,,spp_bar,0.10405377085094665,2007-12-19 16:51:30+00:00
+4,Sensor QC rules,sensor_spikes,True,1.0833333333333333,spp_bar,5.0,2007-12-19 20:02:25+00:00
+4,Sensor QC rules,sensor_freeze,False,,torque_knm,0.0,2007-12-19 18:30:40+00:00
+4,Residual + QC (full system),pack_off,False,,spp_bar+torque_knm,0.09527296809161978,2007-12-20 04:56:45+00:00
+4,Residual + QC (full system),plugged_nozzle,True,22.166666666666668,spp_bar,0.05950105102601348,2007-12-20 07:13:45+00:00
+4,Residual + QC (full system),washout,False,,spp_bar,0.10405377085094665,2007-12-19 16:51:30+00:00
+4,Residual + QC (full system),sensor_spikes,True,0.0,spp_bar,5.0,2007-12-19 20:02:25+00:00
+4,Residual + QC (full system),sensor_freeze,False,,torque_knm,0.0,2007-12-19 18:30:40+00:00
+5,Rolling z-score,pack_off,False,,spp_bar+torque_knm,0.1313077245130489,2007-12-20 07:06:50+00:00
+5,Rolling z-score,sensor_freeze,False,,spp_bar,0.0,2007-12-20 04:51:45+00:00
+5,Rolling z-score,plugged_nozzle,False,,spp_bar,0.08125178041653118,2007-12-19 15:40:15+00:00
+5,Rolling z-score,torque_buildup,False,,torque_knm,0.26083381077510637,2007-12-19 17:21:40+00:00
+5,Rolling z-score,sensor_spikes,False,,torque_knm,3.0,2007-12-20 01:36:15+00:00
+5,Rolling z-score,washout,False,,spp_bar,0.11185702304578961,2007-12-19 20:36:35+00:00
+5,Isolation Forest,pack_off,False,,spp_bar+torque_knm,0.1313077245130489,2007-12-20 07:06:50+00:00
+5,Isolation Forest,sensor_freeze,True,2.25,spp_bar,0.0,2007-12-20 04:51:45+00:00
+5,Isolation Forest,plugged_nozzle,False,,spp_bar,0.08125178041653118,2007-12-19 15:40:15+00:00
+5,Isolation Forest,torque_buildup,False,,torque_knm,0.26083381077510637,2007-12-19 17:21:40+00:00
+5,Isolation Forest,sensor_spikes,False,,torque_knm,3.0,2007-12-20 01:36:15+00:00
+5,Isolation Forest,washout,False,,spp_bar,0.11185702304578961,2007-12-19 20:36:35+00:00
+5,Residual model + EWMA,pack_off,False,,spp_bar+torque_knm,0.1313077245130489,2007-12-20 07:06:50+00:00
+5,Residual model + EWMA,sensor_freeze,False,,spp_bar,0.0,2007-12-20 04:51:45+00:00
+5,Residual model + EWMA,plugged_nozzle,True,16.416666666666668,spp_bar,0.08125178041653118,2007-12-19 15:40:15+00:00
+5,Residual model + EWMA,torque_buildup,True,15.75,torque_knm,0.26083381077510637,2007-12-19 17:21:40+00:00
+5,Residual model + EWMA,sensor_spikes,False,,torque_knm,3.0,2007-12-20 01:36:15+00:00
+5,Residual model + EWMA,washout,True,28.083333333333332,spp_bar,0.11185702304578961,2007-12-19 20:36:35+00:00
+5,Sensor QC rules,pack_off,False,,spp_bar+torque_knm,0.1313077245130489,2007-12-20 07:06:50+00:00
+5,Sensor QC rules,sensor_freeze,True,2.25,spp_bar,0.0,2007-12-20 04:51:45+00:00
+5,Sensor QC rules,plugged_nozzle,False,,spp_bar,0.08125178041653118,2007-12-19 15:40:15+00:00
+5,Sensor QC rules,torque_buildup,False,,torque_knm,0.26083381077510637,2007-12-19 17:21:40+00:00
+5,Sensor QC rules,sensor_spikes,False,,torque_knm,3.0,2007-12-20 01:36:15+00:00
+5,Sensor QC rules,washout,False,,spp_bar,0.11185702304578961,2007-12-19 20:36:35+00:00
+5,Residual + QC (full system),pack_off,False,,spp_bar+torque_knm,0.1313077245130489,2007-12-20 07:06:50+00:00
+5,Residual + QC (full system),sensor_freeze,True,2.25,spp_bar,0.0,2007-12-20 04:51:45+00:00
+5,Residual + QC (full system),plugged_nozzle,True,16.416666666666668,spp_bar,0.08125178041653118,2007-12-19 15:40:15+00:00
+5,Residual + QC (full system),torque_buildup,True,15.75,torque_knm,0.26083381077510637,2007-12-19 17:21:40+00:00
+5,Residual + QC (full system),sensor_spikes,False,,torque_knm,3.0,2007-12-20 01:36:15+00:00
+5,Residual + QC (full system),washout,True,28.083333333333332,spp_bar,0.11185702304578961,2007-12-19 20:36:35+00:00
+6,Rolling z-score,plugged_nozzle,False,,spp_bar,0.056185552142876474,2007-12-20 06:35:25+00:00
+6,Rolling z-score,torque_buildup,False,,torque_knm,0.12390290697193795,2007-12-19 20:36:55+00:00
+6,Rolling z-score,washout,False,,spp_bar,0.04807969552902295,2007-12-20 04:42:00+00:00
+6,Rolling z-score,sensor_spikes,False,,spp_bar,3.0,2007-12-19 16:57:20+00:00
+6,Rolling z-score,sensor_freeze,False,,spp_bar,0.0,2007-12-20 01:46:20+00:00
+6,Rolling z-score,pack_off,False,,spp_bar+torque_knm,0.09369763363278119,2007-12-19 22:08:10+00:00
+6,Isolation Forest,plugged_nozzle,True,5.083333333333333,spp_bar,0.056185552142876474,2007-12-20 06:35:25+00:00
+6,Isolation Forest,torque_buildup,False,,torque_knm,0.12390290697193795,2007-12-19 20:36:55+00:00
+6,Isolation Forest,washout,False,,spp_bar,0.04807969552902295,2007-12-20 04:42:00+00:00
+6,Isolation Forest,sensor_spikes,False,,spp_bar,3.0,2007-12-19 16:57:20+00:00
+6,Isolation Forest,sensor_freeze,True,4.083333333333333,spp_bar,0.0,2007-12-20 01:46:20+00:00
+6,Isolation Forest,pack_off,False,,spp_bar+torque_knm,0.09369763363278119,2007-12-19 22:08:10+00:00
+6,Residual model + EWMA,plugged_nozzle,False,,spp_bar,0.056185552142876474,2007-12-20 06:35:25+00:00
+6,Residual model + EWMA,torque_buildup,False,,torque_knm,0.12390290697193795,2007-12-19 20:36:55+00:00
+6,Residual model + EWMA,washout,False,,spp_bar,0.04807969552902295,2007-12-20 04:42:00+00:00
+6,Residual model + EWMA,sensor_spikes,False,,spp_bar,3.0,2007-12-19 16:57:20+00:00
+6,Residual model + EWMA,sensor_freeze,True,8.5,spp_bar,0.0,2007-12-20 01:46:20+00:00
+6,Residual model + EWMA,pack_off,False,,spp_bar+torque_knm,0.09369763363278119,2007-12-19 22:08:10+00:00
+6,Sensor QC rules,plugged_nozzle,False,,spp_bar,0.056185552142876474,2007-12-20 06:35:25+00:00
+6,Sensor QC rules,torque_buildup,False,,torque_knm,0.12390290697193795,2007-12-19 20:36:55+00:00
+6,Sensor QC rules,washout,False,,spp_bar,0.04807969552902295,2007-12-20 04:42:00+00:00
+6,Sensor QC rules,sensor_spikes,False,,spp_bar,3.0,2007-12-19 16:57:20+00:00
+6,Sensor QC rules,sensor_freeze,True,2.25,spp_bar,0.0,2007-12-20 01:46:20+00:00
+6,Sensor QC rules,pack_off,False,,spp_bar+torque_knm,0.09369763363278119,2007-12-19 22:08:10+00:00
+6,Residual + QC (full system),plugged_nozzle,False,,spp_bar,0.056185552142876474,2007-12-20 06:35:25+00:00
+6,Residual + QC (full system),torque_buildup,False,,torque_knm,0.12390290697193795,2007-12-19 20:36:55+00:00
+6,Residual + QC (full system),washout,False,,spp_bar,0.04807969552902295,2007-12-20 04:42:00+00:00
+6,Residual + QC (full system),sensor_spikes,False,,spp_bar,3.0,2007-12-19 16:57:20+00:00
+6,Residual + QC (full system),sensor_freeze,True,2.25,spp_bar,0.0,2007-12-20 01:46:20+00:00
+6,Residual + QC (full system),pack_off,False,,spp_bar+torque_knm,0.09369763363278119,2007-12-19 22:08:10+00:00
+7,Rolling z-score,sensor_spikes,False,,spp_bar,4.0,2007-12-19 21:03:55+00:00
+7,Rolling z-score,plugged_nozzle,False,,spp_bar,0.056953631060220666,2007-12-20 05:32:20+00:00
+7,Rolling z-score,washout,False,,spp_bar,0.13456072520314566,2007-12-19 16:45:40+00:00
+7,Rolling z-score,sensor_freeze,False,,torque_knm,0.0,2007-12-20 07:29:45+00:00
+7,Rolling z-score,pack_off,False,,spp_bar+torque_knm,0.04474705226460112,2007-12-19 23:22:20+00:00
+7,Isolation Forest,sensor_spikes,False,,spp_bar,4.0,2007-12-19 21:03:55+00:00
+7,Isolation Forest,plugged_nozzle,True,11.0,spp_bar,0.056953631060220666,2007-12-20 05:32:20+00:00
+7,Isolation Forest,washout,False,,spp_bar,0.13456072520314566,2007-12-19 16:45:40+00:00
+7,Isolation Forest,sensor_freeze,False,,torque_knm,0.0,2007-12-20 07:29:45+00:00
+7,Isolation Forest,pack_off,False,,spp_bar+torque_knm,0.04474705226460112,2007-12-19 23:22:20+00:00
+7,Residual model + EWMA,sensor_spikes,False,,spp_bar,4.0,2007-12-19 21:03:55+00:00
+7,Residual model + EWMA,plugged_nozzle,False,,spp_bar,0.056953631060220666,2007-12-20 05:32:20+00:00
+7,Residual model + EWMA,washout,True,18.583333333333332,spp_bar,0.13456072520314566,2007-12-19 16:45:40+00:00
+7,Residual model + EWMA,sensor_freeze,False,,torque_knm,0.0,2007-12-20 07:29:45+00:00
+7,Residual model + EWMA,pack_off,False,,spp_bar+torque_knm,0.04474705226460112,2007-12-19 23:22:20+00:00
+7,Sensor QC rules,sensor_spikes,True,1.8333333333333333,spp_bar,4.0,2007-12-19 21:03:55+00:00
+7,Sensor QC rules,plugged_nozzle,False,,spp_bar,0.056953631060220666,2007-12-20 05:32:20+00:00
+7,Sensor QC rules,washout,False,,spp_bar,0.13456072520314566,2007-12-19 16:45:40+00:00
+7,Sensor QC rules,sensor_freeze,False,,torque_knm,0.0,2007-12-20 07:29:45+00:00
+7,Sensor QC rules,pack_off,False,,spp_bar+torque_knm,0.04474705226460112,2007-12-19 23:22:20+00:00
+7,Residual + QC (full system),sensor_spikes,True,1.8333333333333333,spp_bar,4.0,2007-12-19 21:03:55+00:00
+7,Residual + QC (full system),plugged_nozzle,False,,spp_bar,0.056953631060220666,2007-12-20 05:32:20+00:00
+7,Residual + QC (full system),washout,True,18.583333333333332,spp_bar,0.13456072520314566,2007-12-19 16:45:40+00:00
+7,Residual + QC (full system),sensor_freeze,False,,torque_knm,0.0,2007-12-20 07:29:45+00:00
+7,Residual + QC (full system),pack_off,False,,spp_bar+torque_knm,0.04474705226460112,2007-12-19 23:22:20+00:00
+8,Rolling z-score,washout,False,,spp_bar,0.03201384627893409,2007-12-20 04:47:25+00:00
+8,Rolling z-score,torque_buildup,False,,torque_knm,0.1384433734112588,2007-12-20 06:49:25+00:00
+8,Rolling z-score,sensor_spikes,False,,torque_knm,5.0,2007-12-19 18:39:15+00:00
+8,Rolling z-score,pack_off,False,,spp_bar+torque_knm,0.06827203285549248,2007-12-19 16:07:25+00:00
+8,Rolling z-score,plugged_nozzle,False,,spp_bar,0.07148751479203647,2007-12-19 20:44:15+00:00
+8,Rolling z-score,sensor_freeze,False,,spp_bar,0.0,2007-12-20 01:26:40+00:00
+8,Isolation Forest,washout,True,9.333333333333334,spp_bar,0.03201384627893409,2007-12-20 04:47:25+00:00
+8,Isolation Forest,torque_buildup,False,,torque_knm,0.1384433734112588,2007-12-20 06:49:25+00:00
+8,Isolation Forest,sensor_spikes,False,,torque_knm,5.0,2007-12-19 18:39:15+00:00
+8,Isolation Forest,pack_off,False,,spp_bar+torque_knm,0.06827203285549248,2007-12-19 16:07:25+00:00
+8,Isolation Forest,plugged_nozzle,False,,spp_bar,0.07148751479203647,2007-12-19 20:44:15+00:00
+8,Isolation Forest,sensor_freeze,False,,spp_bar,0.0,2007-12-20 01:26:40+00:00
+8,Residual model + EWMA,washout,False,,spp_bar,0.03201384627893409,2007-12-20 04:47:25+00:00
+8,Residual model + EWMA,torque_buildup,False,,torque_knm,0.1384433734112588,2007-12-20 06:49:25+00:00
+8,Residual model + EWMA,sensor_spikes,False,,torque_knm,5.0,2007-12-19 18:39:15+00:00
+8,Residual model + EWMA,pack_off,False,,spp_bar+torque_knm,0.06827203285549248,2007-12-19 16:07:25+00:00
+8,Residual model + EWMA,plugged_nozzle,True,9.25,spp_bar,0.07148751479203647,2007-12-19 20:44:15+00:00
+8,Residual model + EWMA,sensor_freeze,False,,spp_bar,0.0,2007-12-20 01:26:40+00:00
+8,Sensor QC rules,washout,False,,spp_bar,0.03201384627893409,2007-12-20 04:47:25+00:00
+8,Sensor QC rules,torque_buildup,False,,torque_knm,0.1384433734112588,2007-12-20 06:49:25+00:00
+8,Sensor QC rules,sensor_spikes,False,,torque_knm,5.0,2007-12-19 18:39:15+00:00
+8,Sensor QC rules,pack_off,False,,spp_bar+torque_knm,0.06827203285549248,2007-12-19 16:07:25+00:00
+8,Sensor QC rules,plugged_nozzle,False,,spp_bar,0.07148751479203647,2007-12-19 20:44:15+00:00
+8,Sensor QC rules,sensor_freeze,True,2.25,spp_bar,0.0,2007-12-20 01:26:40+00:00
+8,Residual + QC (full system),washout,False,,spp_bar,0.03201384627893409,2007-12-20 04:47:25+00:00
+8,Residual + QC (full system),torque_buildup,False,,torque_knm,0.1384433734112588,2007-12-20 06:49:25+00:00
+8,Residual + QC (full system),sensor_spikes,False,,torque_knm,5.0,2007-12-19 18:39:15+00:00
+8,Residual + QC (full system),pack_off,False,,spp_bar+torque_knm,0.06827203285549248,2007-12-19 16:07:25+00:00
+8,Residual + QC (full system),plugged_nozzle,True,9.25,spp_bar,0.07148751479203647,2007-12-19 20:44:15+00:00
+8,Residual + QC (full system),sensor_freeze,True,2.25,spp_bar,0.0,2007-12-20 01:26:40+00:00
+9,Rolling z-score,torque_buildup,False,,torque_knm,0.10225042027175718,2007-12-20 07:08:20+00:00
+9,Rolling z-score,sensor_spikes,False,,torque_knm,4.0,2007-12-19 21:47:35+00:00
+9,Rolling z-score,plugged_nozzle,False,,spp_bar,0.10452958269132011,2007-12-19 17:19:10+00:00
+9,Rolling z-score,sensor_freeze,False,,torque_knm,0.0,2007-12-19 19:59:45+00:00
+9,Rolling z-score,washout,False,,spp_bar,0.13189088177557096,2007-12-20 04:34:50+00:00
+9,Rolling z-score,pack_off,False,,spp_bar+torque_knm,0.04866090480164002,2007-12-19 16:01:50+00:00
+9,Isolation Forest,torque_buildup,True,10.0,torque_knm,0.10225042027175718,2007-12-20 07:08:20+00:00
+9,Isolation Forest,sensor_spikes,False,,torque_knm,4.0,2007-12-19 21:47:35+00:00
+9,Isolation Forest,plugged_nozzle,False,,spp_bar,0.10452958269132011,2007-12-19 17:19:10+00:00
+9,Isolation Forest,sensor_freeze,False,,torque_knm,0.0,2007-12-19 19:59:45+00:00
+9,Isolation Forest,washout,False,,spp_bar,0.13189088177557096,2007-12-20 04:34:50+00:00
+9,Isolation Forest,pack_off,False,,spp_bar+torque_knm,0.04866090480164002,2007-12-19 16:01:50+00:00
+9,Residual model + EWMA,torque_buildup,False,,torque_knm,0.10225042027175718,2007-12-20 07:08:20+00:00
+9,Residual model + EWMA,sensor_spikes,False,,torque_knm,4.0,2007-12-19 21:47:35+00:00
+9,Residual model + EWMA,plugged_nozzle,True,25.25,spp_bar,0.10452958269132011,2007-12-19 17:19:10+00:00
+9,Residual model + EWMA,sensor_freeze,True,0.8333333333333334,torque_knm,0.0,2007-12-19 19:59:45+00:00
+9,Residual model + EWMA,washout,True,26.416666666666668,spp_bar,0.13189088177557096,2007-12-20 04:34:50+00:00
+9,Residual model + EWMA,pack_off,False,,spp_bar+torque_knm,0.04866090480164002,2007-12-19 16:01:50+00:00
+9,Sensor QC rules,torque_buildup,False,,torque_knm,0.10225042027175718,2007-12-20 07:08:20+00:00
+9,Sensor QC rules,sensor_spikes,False,,torque_knm,4.0,2007-12-19 21:47:35+00:00
+9,Sensor QC rules,plugged_nozzle,False,,spp_bar,0.10452958269132011,2007-12-19 17:19:10+00:00
+9,Sensor QC rules,sensor_freeze,False,,torque_knm,0.0,2007-12-19 19:59:45+00:00
+9,Sensor QC rules,washout,False,,spp_bar,0.13189088177557096,2007-12-20 04:34:50+00:00
+9,Sensor QC rules,pack_off,False,,spp_bar+torque_knm,0.04866090480164002,2007-12-19 16:01:50+00:00
+9,Residual + QC (full system),torque_buildup,False,,torque_knm,0.10225042027175718,2007-12-20 07:08:20+00:00
+9,Residual + QC (full system),sensor_spikes,False,,torque_knm,4.0,2007-12-19 21:47:35+00:00
+9,Residual + QC (full system),plugged_nozzle,True,25.25,spp_bar,0.10452958269132011,2007-12-19 17:19:10+00:00
+9,Residual + QC (full system),sensor_freeze,True,0.8333333333333334,torque_knm,0.0,2007-12-19 19:59:45+00:00
+9,Residual + QC (full system),washout,True,26.416666666666668,spp_bar,0.13189088177557096,2007-12-20 04:34:50+00:00
+9,Residual + QC (full system),pack_off,False,,spp_bar+torque_knm,0.04866090480164002,2007-12-19 16:01:50+00:00
+10,Rolling z-score,torque_buildup,False,,torque_knm,0.15574055754712895,2007-12-19 18:24:30+00:00
+10,Rolling z-score,sensor_freeze,False,,spp_bar,0.0,2007-12-19 21:43:55+00:00
+10,Rolling z-score,pack_off,False,,spp_bar+torque_knm,0.10204413845231028,2007-12-20 04:47:25+00:00
+10,Rolling z-score,plugged_nozzle,False,,spp_bar,0.0991620600065064,2007-12-19 15:27:25+00:00
+10,Rolling z-score,sensor_spikes,False,,torque_knm,5.0,2007-12-20 06:52:20+00:00
+10,Isolation Forest,torque_buildup,False,,torque_knm,0.15574055754712895,2007-12-19 18:24:30+00:00
+10,Isolation Forest,sensor_freeze,False,,spp_bar,0.0,2007-12-19 21:43:55+00:00
+10,Isolation Forest,pack_off,True,2.9166666666666665,spp_bar+torque_knm,0.10204413845231028,2007-12-20 04:47:25+00:00
+10,Isolation Forest,plugged_nozzle,False,,spp_bar,0.0991620600065064,2007-12-19 15:27:25+00:00
+10,Isolation Forest,sensor_spikes,False,,torque_knm,5.0,2007-12-20 06:52:20+00:00
+10,Residual model + EWMA,torque_buildup,False,,torque_knm,0.15574055754712895,2007-12-19 18:24:30+00:00
+10,Residual model + EWMA,sensor_freeze,False,,spp_bar,0.0,2007-12-19 21:43:55+00:00
+10,Residual model + EWMA,pack_off,False,,spp_bar+torque_knm,0.10204413845231028,2007-12-20 04:47:25+00:00
+10,Residual model + EWMA,plugged_nozzle,True,10.333333333333334,spp_bar,0.0991620600065064,2007-12-19 15:27:25+00:00
+10,Residual model + EWMA,sensor_spikes,False,,torque_knm,5.0,2007-12-20 06:52:20+00:00
+10,Sensor QC rules,torque_buildup,False,,torque_knm,0.15574055754712895,2007-12-19 18:24:30+00:00
+10,Sensor QC rules,sensor_freeze,True,2.25,spp_bar,0.0,2007-12-19 21:43:55+00:00
+10,Sensor QC rules,pack_off,False,,spp_bar+torque_knm,0.10204413845231028,2007-12-20 04:47:25+00:00
+10,Sensor QC rules,plugged_nozzle,False,,spp_bar,0.0991620600065064,2007-12-19 15:27:25+00:00
+10,Sensor QC rules,sensor_spikes,False,,torque_knm,5.0,2007-12-20 06:52:20+00:00
+10,Residual + QC (full system),torque_buildup,False,,torque_knm,0.15574055754712895,2007-12-19 18:24:30+00:00
+10,Residual + QC (full system),sensor_freeze,True,2.25,spp_bar,0.0,2007-12-19 21:43:55+00:00
+10,Residual + QC (full system),pack_off,False,,spp_bar+torque_knm,0.10204413845231028,2007-12-20 04:47:25+00:00
+10,Residual + QC (full system),plugged_nozzle,True,10.333333333333334,spp_bar,0.0991620600065064,2007-12-19 15:27:25+00:00
+10,Residual + QC (full system),sensor_spikes,False,,torque_knm,5.0,2007-12-20 06:52:20+00:00
+11,Rolling z-score,torque_buildup,False,,torque_knm,0.3487534371185531,2007-12-19 19:08:10+00:00
+11,Rolling z-score,pack_off,False,,spp_bar+torque_knm,0.07239298260725377,2007-12-20 01:01:15+00:00
+11,Rolling z-score,sensor_freeze,False,,torque_knm,0.0,2007-12-20 04:33:05+00:00
+11,Rolling z-score,sensor_spikes,False,,torque_knm,3.0,2007-12-19 23:29:35+00:00
+11,Rolling z-score,plugged_nozzle,False,,spp_bar,0.09465089173054106,2007-12-19 20:42:50+00:00
+11,Rolling z-score,washout,False,,spp_bar,0.1120049684858589,2007-12-19 17:21:55+00:00
+11,Isolation Forest,torque_buildup,True,6.166666666666667,torque_knm,0.3487534371185531,2007-12-19 19:08:10+00:00
+11,Isolation Forest,pack_off,True,0.8333333333333334,spp_bar+torque_knm,0.07239298260725377,2007-12-20 01:01:15+00:00
+11,Isolation Forest,sensor_freeze,False,,torque_knm,0.0,2007-12-20 04:33:05+00:00
+11,Isolation Forest,sensor_spikes,False,,torque_knm,3.0,2007-12-19 23:29:35+00:00
+11,Isolation Forest,plugged_nozzle,False,,spp_bar,0.09465089173054106,2007-12-19 20:42:50+00:00
+11,Isolation Forest,washout,False,,spp_bar,0.1120049684858589,2007-12-19 17:21:55+00:00
+11,Residual model + EWMA,torque_buildup,True,6.0,torque_knm,0.3487534371185531,2007-12-19 19:08:10+00:00
+11,Residual model + EWMA,pack_off,True,2.5833333333333335,spp_bar+torque_knm,0.07239298260725377,2007-12-20 01:01:15+00:00
+11,Residual model + EWMA,sensor_freeze,False,,torque_knm,0.0,2007-12-20 04:33:05+00:00
+11,Residual model + EWMA,sensor_spikes,False,,torque_knm,3.0,2007-12-19 23:29:35+00:00
+11,Residual model + EWMA,plugged_nozzle,True,9.916666666666666,spp_bar,0.09465089173054106,2007-12-19 20:42:50+00:00
+11,Residual model + EWMA,washout,True,17.75,spp_bar,0.1120049684858589,2007-12-19 17:21:55+00:00
+11,Sensor QC rules,torque_buildup,False,,torque_knm,0.3487534371185531,2007-12-19 19:08:10+00:00
+11,Sensor QC rules,pack_off,False,,spp_bar+torque_knm,0.07239298260725377,2007-12-20 01:01:15+00:00
+11,Sensor QC rules,sensor_freeze,False,,torque_knm,0.0,2007-12-20 04:33:05+00:00
+11,Sensor QC rules,sensor_spikes,False,,torque_knm,3.0,2007-12-19 23:29:35+00:00
+11,Sensor QC rules,plugged_nozzle,False,,spp_bar,0.09465089173054106,2007-12-19 20:42:50+00:00
+11,Sensor QC rules,washout,False,,spp_bar,0.1120049684858589,2007-12-19 17:21:55+00:00
+11,Residual + QC (full system),torque_buildup,True,6.0,torque_knm,0.3487534371185531,2007-12-19 19:08:10+00:00
+11,Residual + QC (full system),pack_off,True,2.5833333333333335,spp_bar+torque_knm,0.07239298260725377,2007-12-20 01:01:15+00:00
+11,Residual + QC (full system),sensor_freeze,False,,torque_knm,0.0,2007-12-20 04:33:05+00:00
+11,Residual + QC (full system),sensor_spikes,False,,torque_knm,3.0,2007-12-19 23:29:35+00:00
+11,Residual + QC (full system),plugged_nozzle,True,9.916666666666666,spp_bar,0.09465089173054106,2007-12-19 20:42:50+00:00
+11,Residual + QC (full system),washout,True,17.75,spp_bar,0.1120049684858589,2007-12-19 17:21:55+00:00
+12,Rolling z-score,pack_off,False,,spp_bar+torque_knm,0.13297565869006905,2007-12-20 06:59:45+00:00
+12,Rolling z-score,torque_buildup,False,,torque_knm,0.3401139150268214,2007-12-19 17:00:55+00:00
+12,Rolling z-score,plugged_nozzle,False,,spp_bar,0.11469682047271869,2007-12-20 05:03:05+00:00
+12,Rolling z-score,sensor_spikes,False,,torque_knm,5.0,2007-12-19 23:07:20+00:00
+12,Rolling z-score,sensor_freeze,False,,spp_bar,0.0,2007-12-19 19:58:00+00:00
+12,Isolation Forest,pack_off,False,,spp_bar+torque_knm,0.13297565869006905,2007-12-20 06:59:45+00:00
+12,Isolation Forest,torque_buildup,False,,torque_knm,0.3401139150268214,2007-12-19 17:00:55+00:00
+12,Isolation Forest,plugged_nozzle,True,1.0,spp_bar,0.11469682047271869,2007-12-20 05:03:05+00:00
+12,Isolation Forest,sensor_spikes,False,,torque_knm,5.0,2007-12-19 23:07:20+00:00
+12,Isolation Forest,sensor_freeze,False,,spp_bar,0.0,2007-12-19 19:58:00+00:00
+12,Residual model + EWMA,pack_off,False,,spp_bar+torque_knm,0.13297565869006905,2007-12-20 06:59:45+00:00
+12,Residual model + EWMA,torque_buildup,False,,torque_knm,0.3401139150268214,2007-12-19 17:00:55+00:00
+12,Residual model + EWMA,plugged_nozzle,False,,spp_bar,0.11469682047271869,2007-12-20 05:03:05+00:00
+12,Residual model + EWMA,sensor_spikes,False,,torque_knm,5.0,2007-12-19 23:07:20+00:00
+12,Residual model + EWMA,sensor_freeze,True,2.9166666666666665,spp_bar,0.0,2007-12-19 19:58:00+00:00
+12,Sensor QC rules,pack_off,False,,spp_bar+torque_knm,0.13297565869006905,2007-12-20 06:59:45+00:00
+12,Sensor QC rules,torque_buildup,False,,torque_knm,0.3401139150268214,2007-12-19 17:00:55+00:00
+12,Sensor QC rules,plugged_nozzle,False,,spp_bar,0.11469682047271869,2007-12-20 05:03:05+00:00
+12,Sensor QC rules,sensor_spikes,False,,torque_knm,5.0,2007-12-19 23:07:20+00:00
+12,Sensor QC rules,sensor_freeze,True,2.25,spp_bar,0.0,2007-12-19 19:58:00+00:00
+12,Residual + QC (full system),pack_off,False,,spp_bar+torque_knm,0.13297565869006905,2007-12-20 06:59:45+00:00
+12,Residual + QC (full system),torque_buildup,False,,torque_knm,0.3401139150268214,2007-12-19 17:00:55+00:00
+12,Residual + QC (full system),plugged_nozzle,False,,spp_bar,0.11469682047271869,2007-12-20 05:03:05+00:00
+12,Residual + QC (full system),sensor_spikes,False,,torque_knm,5.0,2007-12-19 23:07:20+00:00
+12,Residual + QC (full system),sensor_freeze,True,2.25,spp_bar,0.0,2007-12-19 19:58:00+00:00
+13,Rolling z-score,washout,False,,spp_bar,0.08259360567641057,2007-12-20 06:58:15+00:00
+13,Rolling z-score,plugged_nozzle,False,,spp_bar,0.03170398834750663,2007-12-20 05:32:40+00:00
+13,Rolling z-score,sensor_spikes,False,,spp_bar,6.0,2007-12-19 21:08:25+00:00
+13,Rolling z-score,torque_buildup,False,,torque_knm,0.29115601236077737,2007-12-19 17:21:20+00:00
+13,Rolling z-score,pack_off,False,,spp_bar+torque_knm,0.07459723621909473,2007-12-19 15:43:15+00:00
+13,Rolling z-score,sensor_freeze,False,,spp_bar,0.0,2007-12-19 23:44:15+00:00
+13,Isolation Forest,washout,False,,spp_bar,0.08259360567641057,2007-12-20 06:58:15+00:00
+13,Isolation Forest,plugged_nozzle,False,,spp_bar,0.03170398834750663,2007-12-20 05:32:40+00:00
+13,Isolation Forest,sensor_spikes,False,,spp_bar,6.0,2007-12-19 21:08:25+00:00
+13,Isolation Forest,torque_buildup,False,,torque_knm,0.29115601236077737,2007-12-19 17:21:20+00:00
+13,Isolation Forest,pack_off,False,,spp_bar+torque_knm,0.07459723621909473,2007-12-19 15:43:15+00:00
+13,Isolation Forest,sensor_freeze,True,9.166666666666666,spp_bar,0.0,2007-12-19 23:44:15+00:00
+13,Residual model + EWMA,washout,False,,spp_bar,0.08259360567641057,2007-12-20 06:58:15+00:00
+13,Residual model + EWMA,plugged_nozzle,False,,spp_bar,0.03170398834750663,2007-12-20 05:32:40+00:00
+13,Residual model + EWMA,sensor_spikes,False,,spp_bar,6.0,2007-12-19 21:08:25+00:00
+13,Residual model + EWMA,torque_buildup,True,15.166666666666666,torque_knm,0.29115601236077737,2007-12-19 17:21:20+00:00
+13,Residual model + EWMA,pack_off,False,,spp_bar+torque_knm,0.07459723621909473,2007-12-19 15:43:15+00:00
+13,Residual model + EWMA,sensor_freeze,False,,spp_bar,0.0,2007-12-19 23:44:15+00:00
+13,Sensor QC rules,washout,False,,spp_bar,0.08259360567641057,2007-12-20 06:58:15+00:00
+13,Sensor QC rules,plugged_nozzle,False,,spp_bar,0.03170398834750663,2007-12-20 05:32:40+00:00
+13,Sensor QC rules,sensor_spikes,True,1.0,spp_bar,6.0,2007-12-19 21:08:25+00:00
+13,Sensor QC rules,torque_buildup,False,,torque_knm,0.29115601236077737,2007-12-19 17:21:20+00:00
+13,Sensor QC rules,pack_off,False,,spp_bar+torque_knm,0.07459723621909473,2007-12-19 15:43:15+00:00
+13,Sensor QC rules,sensor_freeze,True,2.25,spp_bar,0.0,2007-12-19 23:44:15+00:00
+13,Residual + QC (full system),washout,False,,spp_bar,0.08259360567641057,2007-12-20 06:58:15+00:00
+13,Residual + QC (full system),plugged_nozzle,False,,spp_bar,0.03170398834750663,2007-12-20 05:32:40+00:00
+13,Residual + QC (full system),sensor_spikes,True,1.0,spp_bar,6.0,2007-12-19 21:08:25+00:00
+13,Residual + QC (full system),torque_buildup,True,15.166666666666666,torque_knm,0.29115601236077737,2007-12-19 17:21:20+00:00
+13,Residual + QC (full system),pack_off,False,,spp_bar+torque_knm,0.07459723621909473,2007-12-19 15:43:15+00:00
+13,Residual + QC (full system),sensor_freeze,True,2.25,spp_bar,0.0,2007-12-19 23:44:15+00:00
+14,Rolling z-score,sensor_freeze,False,,torque_knm,0.0,2007-12-19 16:42:20+00:00
+14,Rolling z-score,washout,False,,spp_bar,0.048988781291810335,2007-12-20 04:31:30+00:00
+14,Rolling z-score,torque_buildup,False,,torque_knm,0.15772623773809907,2007-12-20 06:43:00+00:00
+14,Rolling z-score,pack_off,False,,spp_bar+torque_knm,0.1263599228809016,2007-12-19 23:46:55+00:00
+14,Rolling z-score,plugged_nozzle,False,,spp_bar,0.11972505239763327,2007-12-19 15:19:30+00:00
+14,Rolling z-score,sensor_spikes,False,,spp_bar,6.0,2007-12-20 01:51:55+00:00
+14,Isolation Forest,sensor_freeze,False,,torque_knm,0.0,2007-12-19 16:42:20+00:00
+14,Isolation Forest,washout,False,,spp_bar,0.048988781291810335,2007-12-20 04:31:30+00:00
+14,Isolation Forest,torque_buildup,False,,torque_knm,0.15772623773809907,2007-12-20 06:43:00+00:00
+14,Isolation Forest,pack_off,True,5.083333333333333,spp_bar+torque_knm,0.1263599228809016,2007-12-19 23:46:55+00:00
+14,Isolation Forest,plugged_nozzle,False,,spp_bar,0.11972505239763327,2007-12-19 15:19:30+00:00
+14,Isolation Forest,sensor_spikes,True,0.5,spp_bar,6.0,2007-12-20 01:51:55+00:00
+14,Residual model + EWMA,sensor_freeze,False,,torque_knm,0.0,2007-12-19 16:42:20+00:00
+14,Residual model + EWMA,washout,False,,spp_bar,0.048988781291810335,2007-12-20 04:31:30+00:00
+14,Residual model + EWMA,torque_buildup,False,,torque_knm,0.15772623773809907,2007-12-20 06:43:00+00:00
+14,Residual model + EWMA,pack_off,True,4.25,spp_bar+torque_knm,0.1263599228809016,2007-12-19 23:46:55+00:00
+14,Residual model + EWMA,plugged_nozzle,True,17.583333333333332,spp_bar,0.11972505239763327,2007-12-19 15:19:30+00:00
+14,Residual model + EWMA,sensor_spikes,False,,spp_bar,6.0,2007-12-20 01:51:55+00:00
+14,Sensor QC rules,sensor_freeze,False,,torque_knm,0.0,2007-12-19 16:42:20+00:00
+14,Sensor QC rules,washout,False,,spp_bar,0.048988781291810335,2007-12-20 04:31:30+00:00
+14,Sensor QC rules,torque_buildup,False,,torque_knm,0.15772623773809907,2007-12-20 06:43:00+00:00
+14,Sensor QC rules,pack_off,False,,spp_bar+torque_knm,0.1263599228809016,2007-12-19 23:46:55+00:00
+14,Sensor QC rules,plugged_nozzle,False,,spp_bar,0.11972505239763327,2007-12-19 15:19:30+00:00
+14,Sensor QC rules,sensor_spikes,False,,spp_bar,6.0,2007-12-20 01:51:55+00:00
+14,Residual + QC (full system),sensor_freeze,False,,torque_knm,0.0,2007-12-19 16:42:20+00:00
+14,Residual + QC (full system),washout,False,,spp_bar,0.048988781291810335,2007-12-20 04:31:30+00:00
+14,Residual + QC (full system),torque_buildup,False,,torque_knm,0.15772623773809907,2007-12-20 06:43:00+00:00
+14,Residual + QC (full system),pack_off,True,4.25,spp_bar+torque_knm,0.1263599228809016,2007-12-19 23:46:55+00:00
+14,Residual + QC (full system),plugged_nozzle,True,17.583333333333332,spp_bar,0.11972505239763327,2007-12-19 15:19:30+00:00
+14,Residual + QC (full system),sensor_spikes,False,,spp_bar,6.0,2007-12-20 01:51:55+00:00
+15,Rolling z-score,torque_buildup,False,,torque_knm,0.13554974667504616,2007-12-20 07:04:00+00:00
+15,Rolling z-score,plugged_nozzle,False,,spp_bar,0.06220142445844665,2007-12-19 20:35:55+00:00
+15,Rolling z-score,sensor_freeze,False,,torque_knm,0.0,2007-12-20 04:33:10+00:00
+15,Rolling z-score,washout,False,,spp_bar,0.07839328457946174,2007-12-19 16:54:15+00:00
+15,Rolling z-score,sensor_spikes,False,,spp_bar,4.0,2007-12-20 00:50:30+00:00
+15,Rolling z-score,pack_off,False,,spp_bar+torque_knm,0.032316306220308344,2007-12-19 18:27:20+00:00
+15,Isolation Forest,torque_buildup,True,14.166666666666666,torque_knm,0.13554974667504616,2007-12-20 07:04:00+00:00
+15,Isolation Forest,plugged_nozzle,False,,spp_bar,0.06220142445844665,2007-12-19 20:35:55+00:00
+15,Isolation Forest,sensor_freeze,False,,torque_knm,0.0,2007-12-20 04:33:10+00:00
+15,Isolation Forest,washout,False,,spp_bar,0.07839328457946174,2007-12-19 16:54:15+00:00
+15,Isolation Forest,sensor_spikes,True,0.0,spp_bar,4.0,2007-12-20 00:50:30+00:00
+15,Isolation Forest,pack_off,False,,spp_bar+torque_knm,0.032316306220308344,2007-12-19 18:27:20+00:00
+15,Residual model + EWMA,torque_buildup,False,,torque_knm,0.13554974667504616,2007-12-20 07:04:00+00:00
+15,Residual model + EWMA,plugged_nozzle,False,,spp_bar,0.06220142445844665,2007-12-19 20:35:55+00:00
+15,Residual model + EWMA,sensor_freeze,False,,torque_knm,0.0,2007-12-20 04:33:10+00:00
+15,Residual model + EWMA,washout,False,,spp_bar,0.07839328457946174,2007-12-19 16:54:15+00:00
+15,Residual model + EWMA,sensor_spikes,False,,spp_bar,4.0,2007-12-20 00:50:30+00:00
+15,Residual model + EWMA,pack_off,False,,spp_bar+torque_knm,0.032316306220308344,2007-12-19 18:27:20+00:00
+15,Sensor QC rules,torque_buildup,False,,torque_knm,0.13554974667504616,2007-12-20 07:04:00+00:00
+15,Sensor QC rules,plugged_nozzle,False,,spp_bar,0.06220142445844665,2007-12-19 20:35:55+00:00
+15,Sensor QC rules,sensor_freeze,False,,torque_knm,0.0,2007-12-20 04:33:10+00:00
+15,Sensor QC rules,washout,False,,spp_bar,0.07839328457946174,2007-12-19 16:54:15+00:00
+15,Sensor QC rules,sensor_spikes,False,,spp_bar,4.0,2007-12-20 00:50:30+00:00
+15,Sensor QC rules,pack_off,False,,spp_bar+torque_knm,0.032316306220308344,2007-12-19 18:27:20+00:00
+15,Residual + QC (full system),torque_buildup,False,,torque_knm,0.13554974667504616,2007-12-20 07:04:00+00:00
+15,Residual + QC (full system),plugged_nozzle,False,,spp_bar,0.06220142445844665,2007-12-19 20:35:55+00:00
+15,Residual + QC (full system),sensor_freeze,False,,torque_knm,0.0,2007-12-20 04:33:10+00:00
+15,Residual + QC (full system),washout,False,,spp_bar,0.07839328457946174,2007-12-19 16:54:15+00:00
+15,Residual + QC (full system),sensor_spikes,False,,spp_bar,4.0,2007-12-20 00:50:30+00:00
+15,Residual + QC (full system),pack_off,False,,spp_bar+torque_knm,0.032316306220308344,2007-12-19 18:27:20+00:00
+16,Rolling z-score,washout,False,,spp_bar,0.13248594378323306,2007-12-20 04:48:25+00:00
+16,Rolling z-score,torque_buildup,False,,torque_knm,0.3695904213505845,2007-12-19 17:02:20+00:00
+16,Rolling z-score,pack_off,False,,spp_bar+torque_knm,0.14543340962925727,2007-12-20 07:31:30+00:00
+16,Rolling z-score,sensor_freeze,False,,spp_bar,0.0,2007-12-19 15:42:40+00:00
+16,Rolling z-score,sensor_spikes,False,,torque_knm,4.0,2007-12-19 22:36:00+00:00
+16,Rolling z-score,plugged_nozzle,False,,spp_bar,0.023358032526021005,2007-12-19 20:01:45+00:00
+16,Isolation Forest,washout,False,,spp_bar,0.13248594378323306,2007-12-20 04:48:25+00:00
+16,Isolation Forest,torque_buildup,False,,torque_knm,0.3695904213505845,2007-12-19 17:02:20+00:00
+16,Isolation Forest,pack_off,False,,spp_bar+torque_knm,0.14543340962925727,2007-12-20 07:31:30+00:00
+16,Isolation Forest,sensor_freeze,False,,spp_bar,0.0,2007-12-19 15:42:40+00:00
+16,Isolation Forest,sensor_spikes,False,,torque_knm,4.0,2007-12-19 22:36:00+00:00
+16,Isolation Forest,plugged_nozzle,False,,spp_bar,0.023358032526021005,2007-12-19 20:01:45+00:00
+16,Residual model + EWMA,washout,True,18.0,spp_bar,0.13248594378323306,2007-12-20 04:48:25+00:00
+16,Residual model + EWMA,torque_buildup,False,,torque_knm,0.3695904213505845,2007-12-19 17:02:20+00:00
+16,Residual model + EWMA,pack_off,True,3.3333333333333335,spp_bar+torque_knm,0.14543340962925727,2007-12-20 07:31:30+00:00
+16,Residual model + EWMA,sensor_freeze,False,,spp_bar,0.0,2007-12-19 15:42:40+00:00
+16,Residual model + EWMA,sensor_spikes,False,,torque_knm,4.0,2007-12-19 22:36:00+00:00
+16,Residual model + EWMA,plugged_nozzle,True,0.0,spp_bar,0.023358032526021005,2007-12-19 20:01:45+00:00
+16,Sensor QC rules,washout,False,,spp_bar,0.13248594378323306,2007-12-20 04:48:25+00:00
+16,Sensor QC rules,torque_buildup,False,,torque_knm,0.3695904213505845,2007-12-19 17:02:20+00:00
+16,Sensor QC rules,pack_off,False,,spp_bar+torque_knm,0.14543340962925727,2007-12-20 07:31:30+00:00
+16,Sensor QC rules,sensor_freeze,True,2.25,spp_bar,0.0,2007-12-19 15:42:40+00:00
+16,Sensor QC rules,sensor_spikes,False,,torque_knm,4.0,2007-12-19 22:36:00+00:00
+16,Sensor QC rules,plugged_nozzle,False,,spp_bar,0.023358032526021005,2007-12-19 20:01:45+00:00
+16,Residual + QC (full system),washout,True,18.0,spp_bar,0.13248594378323306,2007-12-20 04:48:25+00:00
+16,Residual + QC (full system),torque_buildup,False,,torque_knm,0.3695904213505845,2007-12-19 17:02:20+00:00
+16,Residual + QC (full system),pack_off,True,3.25,spp_bar+torque_knm,0.14543340962925727,2007-12-20 07:31:30+00:00
+16,Residual + QC (full system),sensor_freeze,True,2.25,spp_bar,0.0,2007-12-19 15:42:40+00:00
+16,Residual + QC (full system),sensor_spikes,False,,torque_knm,4.0,2007-12-19 22:36:00+00:00
+16,Residual + QC (full system),plugged_nozzle,True,0.0,spp_bar,0.023358032526021005,2007-12-19 20:01:45+00:00
+17,Rolling z-score,pack_off,False,,spp_bar+torque_knm,0.03183475879160538,2007-12-19 17:49:00+00:00
+17,Rolling z-score,washout,False,,spp_bar,0.0953973060064074,2007-12-20 07:08:20+00:00
+17,Rolling z-score,sensor_freeze,False,,spp_bar,0.0,2007-12-19 20:56:45+00:00
+17,Rolling z-score,plugged_nozzle,False,,spp_bar,0.035612833255961665,2007-12-20 04:54:10+00:00
+17,Rolling z-score,sensor_spikes,False,,torque_knm,4.0,2007-12-19 23:54:50+00:00
+17,Rolling z-score,torque_buildup,False,,torque_knm,0.17974424532165117,2007-12-19 15:25:50+00:00
+17,Isolation Forest,pack_off,False,,spp_bar+torque_knm,0.03183475879160538,2007-12-19 17:49:00+00:00
+17,Isolation Forest,washout,False,,spp_bar,0.0953973060064074,2007-12-20 07:08:20+00:00
+17,Isolation Forest,sensor_freeze,False,,spp_bar,0.0,2007-12-19 20:56:45+00:00
+17,Isolation Forest,plugged_nozzle,True,0.3333333333333333,spp_bar,0.035612833255961665,2007-12-20 04:54:10+00:00
+17,Isolation Forest,sensor_spikes,True,0.0,torque_knm,4.0,2007-12-19 23:54:50+00:00
+17,Isolation Forest,torque_buildup,False,,torque_knm,0.17974424532165117,2007-12-19 15:25:50+00:00
+17,Residual model + EWMA,pack_off,True,0.9166666666666666,spp_bar+torque_knm,0.03183475879160538,2007-12-19 17:49:00+00:00
+17,Residual model + EWMA,washout,False,,spp_bar,0.0953973060064074,2007-12-20 07:08:20+00:00
+17,Residual model + EWMA,sensor_freeze,False,,spp_bar,0.0,2007-12-19 20:56:45+00:00
+17,Residual model + EWMA,plugged_nozzle,False,,spp_bar,0.035612833255961665,2007-12-20 04:54:10+00:00
+17,Residual model + EWMA,sensor_spikes,False,,torque_knm,4.0,2007-12-19 23:54:50+00:00
+17,Residual model + EWMA,torque_buildup,True,13.666666666666666,torque_knm,0.17974424532165117,2007-12-19 15:25:50+00:00
+17,Sensor QC rules,pack_off,False,,spp_bar+torque_knm,0.03183475879160538,2007-12-19 17:49:00+00:00
+17,Sensor QC rules,washout,False,,spp_bar,0.0953973060064074,2007-12-20 07:08:20+00:00
+17,Sensor QC rules,sensor_freeze,True,2.25,spp_bar,0.0,2007-12-19 20:56:45+00:00
+17,Sensor QC rules,plugged_nozzle,False,,spp_bar,0.035612833255961665,2007-12-20 04:54:10+00:00
+17,Sensor QC rules,sensor_spikes,False,,torque_knm,4.0,2007-12-19 23:54:50+00:00
+17,Sensor QC rules,torque_buildup,False,,torque_knm,0.17974424532165117,2007-12-19 15:25:50+00:00
+17,Residual + QC (full system),pack_off,True,0.9166666666666666,spp_bar+torque_knm,0.03183475879160538,2007-12-19 17:49:00+00:00
+17,Residual + QC (full system),washout,False,,spp_bar,0.0953973060064074,2007-12-20 07:08:20+00:00
+17,Residual + QC (full system),sensor_freeze,True,2.25,spp_bar,0.0,2007-12-19 20:56:45+00:00
+17,Residual + QC (full system),plugged_nozzle,False,,spp_bar,0.035612833255961665,2007-12-20 04:54:10+00:00
+17,Residual + QC (full system),sensor_spikes,False,,torque_knm,4.0,2007-12-19 23:54:50+00:00
+17,Residual + QC (full system),torque_buildup,True,13.666666666666666,torque_knm,0.17974424532165117,2007-12-19 15:25:50+00:00
+18,Rolling z-score,washout,False,,spp_bar,0.13888668396579978,2007-12-19 17:31:10+00:00
+18,Rolling z-score,plugged_nozzle,False,,spp_bar,0.05298833723947259,2007-12-20 04:47:55+00:00
+18,Rolling z-score,pack_off,False,,spp_bar+torque_knm,0.04437931548073894,2007-12-19 21:57:20+00:00
+18,Rolling z-score,sensor_freeze,False,,torque_knm,0.0,2007-12-19 15:28:15+00:00
+18,Rolling z-score,sensor_spikes,False,,torque_knm,6.0,2007-12-19 23:23:25+00:00
+18,Rolling z-score,torque_buildup,False,,torque_knm,0.4633206472128273,2007-12-20 07:02:40+00:00
+18,Isolation Forest,washout,False,,spp_bar,0.13888668396579978,2007-12-19 17:31:10+00:00
+18,Isolation Forest,plugged_nozzle,True,3.25,spp_bar,0.05298833723947259,2007-12-20 04:47:55+00:00
+18,Isolation Forest,pack_off,False,,spp_bar+torque_knm,0.04437931548073894,2007-12-19 21:57:20+00:00
+18,Isolation Forest,sensor_freeze,False,,torque_knm,0.0,2007-12-19 15:28:15+00:00
+18,Isolation Forest,sensor_spikes,False,,torque_knm,6.0,2007-12-19 23:23:25+00:00
+18,Isolation Forest,torque_buildup,True,14.75,torque_knm,0.4633206472128273,2007-12-20 07:02:40+00:00
+18,Residual model + EWMA,washout,True,12.0,spp_bar,0.13888668396579978,2007-12-19 17:31:10+00:00
+18,Residual model + EWMA,plugged_nozzle,False,,spp_bar,0.05298833723947259,2007-12-20 04:47:55+00:00
+18,Residual model + EWMA,pack_off,False,,spp_bar+torque_knm,0.04437931548073894,2007-12-19 21:57:20+00:00
+18,Residual model + EWMA,sensor_freeze,False,,torque_knm,0.0,2007-12-19 15:28:15+00:00
+18,Residual model + EWMA,sensor_spikes,False,,torque_knm,6.0,2007-12-19 23:23:25+00:00
+18,Residual model + EWMA,torque_buildup,False,,torque_knm,0.4633206472128273,2007-12-20 07:02:40+00:00
+18,Sensor QC rules,washout,False,,spp_bar,0.13888668396579978,2007-12-19 17:31:10+00:00
+18,Sensor QC rules,plugged_nozzle,False,,spp_bar,0.05298833723947259,2007-12-20 04:47:55+00:00
+18,Sensor QC rules,pack_off,False,,spp_bar+torque_knm,0.04437931548073894,2007-12-19 21:57:20+00:00
+18,Sensor QC rules,sensor_freeze,False,,torque_knm,0.0,2007-12-19 15:28:15+00:00
+18,Sensor QC rules,sensor_spikes,False,,torque_knm,6.0,2007-12-19 23:23:25+00:00
+18,Sensor QC rules,torque_buildup,False,,torque_knm,0.4633206472128273,2007-12-20 07:02:40+00:00
+18,Residual + QC (full system),washout,True,12.0,spp_bar,0.13888668396579978,2007-12-19 17:31:10+00:00
+18,Residual + QC (full system),plugged_nozzle,False,,spp_bar,0.05298833723947259,2007-12-20 04:47:55+00:00
+18,Residual + QC (full system),pack_off,False,,spp_bar+torque_knm,0.04437931548073894,2007-12-19 21:57:20+00:00
+18,Residual + QC (full system),sensor_freeze,False,,torque_knm,0.0,2007-12-19 15:28:15+00:00
+18,Residual + QC (full system),sensor_spikes,False,,torque_knm,6.0,2007-12-19 23:23:25+00:00
+18,Residual + QC (full system),torque_buildup,False,,torque_knm,0.4633206472128273,2007-12-20 07:02:40+00:00
+19,Rolling z-score,sensor_freeze,False,,torque_knm,0.0,2007-12-19 15:52:55+00:00
+19,Rolling z-score,plugged_nozzle,False,,spp_bar,0.08788949463840295,2007-12-19 21:40:25+00:00
+19,Rolling z-score,pack_off,False,,spp_bar+torque_knm,0.0816623947190056,2007-12-20 03:20:10+00:00
+19,Rolling z-score,washout,False,,spp_bar,0.0600584208664103,2007-12-20 04:45:00+00:00
+19,Rolling z-score,sensor_spikes,False,,torque_knm,4.0,2007-12-20 00:51:20+00:00
+19,Rolling z-score,torque_buildup,False,,torque_knm,0.3342278010623507,2007-12-20 06:46:00+00:00
+19,Isolation Forest,sensor_freeze,False,,torque_knm,0.0,2007-12-19 15:52:55+00:00
+19,Isolation Forest,plugged_nozzle,False,,spp_bar,0.08788949463840295,2007-12-19 21:40:25+00:00
+19,Isolation Forest,pack_off,False,,spp_bar+torque_knm,0.0816623947190056,2007-12-20 03:20:10+00:00
+19,Isolation Forest,washout,False,,spp_bar,0.0600584208664103,2007-12-20 04:45:00+00:00
+19,Isolation Forest,sensor_spikes,True,1.8333333333333333,torque_knm,4.0,2007-12-20 00:51:20+00:00
+19,Isolation Forest,torque_buildup,False,,torque_knm,0.3342278010623507,2007-12-20 06:46:00+00:00
+19,Residual model + EWMA,sensor_freeze,False,,torque_knm,0.0,2007-12-19 15:52:55+00:00
+19,Residual model + EWMA,plugged_nozzle,False,,spp_bar,0.08788949463840295,2007-12-19 21:40:25+00:00
+19,Residual model + EWMA,pack_off,True,2.0,spp_bar+torque_knm,0.0816623947190056,2007-12-20 03:20:10+00:00
+19,Residual model + EWMA,washout,False,,spp_bar,0.0600584208664103,2007-12-20 04:45:00+00:00
+19,Residual model + EWMA,sensor_spikes,False,,torque_knm,4.0,2007-12-20 00:51:20+00:00
+19,Residual model + EWMA,torque_buildup,False,,torque_knm,0.3342278010623507,2007-12-20 06:46:00+00:00
+19,Sensor QC rules,sensor_freeze,False,,torque_knm,0.0,2007-12-19 15:52:55+00:00
+19,Sensor QC rules,plugged_nozzle,False,,spp_bar,0.08788949463840295,2007-12-19 21:40:25+00:00
+19,Sensor QC rules,pack_off,False,,spp_bar+torque_knm,0.0816623947190056,2007-12-20 03:20:10+00:00
+19,Sensor QC rules,washout,False,,spp_bar,0.0600584208664103,2007-12-20 04:45:00+00:00
+19,Sensor QC rules,sensor_spikes,False,,torque_knm,4.0,2007-12-20 00:51:20+00:00
+19,Sensor QC rules,torque_buildup,False,,torque_knm,0.3342278010623507,2007-12-20 06:46:00+00:00
+19,Residual + QC (full system),sensor_freeze,False,,torque_knm,0.0,2007-12-19 15:52:55+00:00
+19,Residual + QC (full system),plugged_nozzle,False,,spp_bar,0.08788949463840295,2007-12-19 21:40:25+00:00
+19,Residual + QC (full system),pack_off,True,2.0,spp_bar+torque_knm,0.0816623947190056,2007-12-20 03:20:10+00:00
+19,Residual + QC (full system),washout,False,,spp_bar,0.0600584208664103,2007-12-20 04:45:00+00:00
+19,Residual + QC (full system),sensor_spikes,False,,torque_knm,4.0,2007-12-20 00:51:20+00:00
+19,Residual + QC (full system),torque_buildup,False,,torque_knm,0.3342278010623507,2007-12-20 06:46:00+00:00
+20,Rolling z-score,washout,False,,spp_bar,0.10604622201430726,2007-12-20 06:49:30+00:00
+20,Rolling z-score,sensor_freeze,False,,spp_bar,0.0,2007-12-19 21:03:00+00:00
+20,Rolling z-score,pack_off,False,,spp_bar+torque_knm,0.05385877672409606,2007-12-19 22:19:50+00:00
+20,Rolling z-score,sensor_spikes,False,,torque_knm,3.0,2007-12-20 05:11:00+00:00
+20,Rolling z-score,torque_buildup,False,,torque_knm,0.2530125579551272,2007-12-19 15:34:05+00:00
+20,Rolling z-score,plugged_nozzle,False,,spp_bar,0.08438218590576989,2007-12-20 00:53:55+00:00
+20,Isolation Forest,washout,False,,spp_bar,0.10604622201430726,2007-12-20 06:49:30+00:00
+20,Isolation Forest,sensor_freeze,False,,spp_bar,0.0,2007-12-19 21:03:00+00:00
+20,Isolation Forest,pack_off,False,,spp_bar+torque_knm,0.05385877672409606,2007-12-19 22:19:50+00:00
+20,Isolation Forest,sensor_spikes,False,,torque_knm,3.0,2007-12-20 05:11:00+00:00
+20,Isolation Forest,torque_buildup,False,,torque_knm,0.2530125579551272,2007-12-19 15:34:05+00:00
+20,Isolation Forest,plugged_nozzle,True,0.0,spp_bar,0.08438218590576989,2007-12-20 00:53:55+00:00
+20,Residual model + EWMA,washout,True,20.75,spp_bar,0.10604622201430726,2007-12-20 06:49:30+00:00
+20,Residual model + EWMA,sensor_freeze,False,,spp_bar,0.0,2007-12-19 21:03:00+00:00
+20,Residual model + EWMA,pack_off,False,,spp_bar+torque_knm,0.05385877672409606,2007-12-19 22:19:50+00:00
+20,Residual model + EWMA,sensor_spikes,False,,torque_knm,3.0,2007-12-20 05:11:00+00:00
+20,Residual model + EWMA,torque_buildup,True,5.416666666666667,torque_knm,0.2530125579551272,2007-12-19 15:34:05+00:00
+20,Residual model + EWMA,plugged_nozzle,True,1.5,spp_bar,0.08438218590576989,2007-12-20 00:53:55+00:00
+20,Sensor QC rules,washout,False,,spp_bar,0.10604622201430726,2007-12-20 06:49:30+00:00
+20,Sensor QC rules,sensor_freeze,True,2.1666666666666665,spp_bar,0.0,2007-12-19 21:03:00+00:00
+20,Sensor QC rules,pack_off,False,,spp_bar+torque_knm,0.05385877672409606,2007-12-19 22:19:50+00:00
+20,Sensor QC rules,sensor_spikes,False,,torque_knm,3.0,2007-12-20 05:11:00+00:00
+20,Sensor QC rules,torque_buildup,False,,torque_knm,0.2530125579551272,2007-12-19 15:34:05+00:00
+20,Sensor QC rules,plugged_nozzle,False,,spp_bar,0.08438218590576989,2007-12-20 00:53:55+00:00
+20,Residual + QC (full system),washout,True,20.75,spp_bar,0.10604622201430726,2007-12-20 06:49:30+00:00
+20,Residual + QC (full system),sensor_freeze,True,2.1666666666666665,spp_bar,0.0,2007-12-19 21:03:00+00:00
+20,Residual + QC (full system),pack_off,False,,spp_bar+torque_knm,0.05385877672409606,2007-12-19 22:19:50+00:00
+20,Residual + QC (full system),sensor_spikes,False,,torque_knm,3.0,2007-12-20 05:11:00+00:00
+20,Residual + QC (full system),torque_buildup,True,5.416666666666667,torque_knm,0.2530125579551272,2007-12-19 15:34:05+00:00
+20,Residual + QC (full system),plugged_nozzle,True,1.5,spp_bar,0.08438218590576989,2007-12-20 00:53:55+00:00
+21,Rolling z-score,washout,False,,spp_bar,0.10568572990486852,2007-12-19 15:21:10+00:00
+21,Rolling z-score,pack_off,False,,spp_bar+torque_knm,0.11064711078321443,2007-12-20 06:39:15+00:00
+21,Rolling z-score,sensor_freeze,False,,torque_knm,0.0,2007-12-19 22:32:55+00:00
+21,Rolling z-score,torque_buildup,False,,torque_knm,0.46760023517750826,2007-12-20 04:29:30+00:00
+21,Rolling z-score,sensor_spikes,False,,torque_knm,4.0,2007-12-19 17:35:55+00:00
+21,Rolling z-score,plugged_nozzle,False,,spp_bar,0.026047559989977202,2007-12-19 20:34:40+00:00
+21,Isolation Forest,washout,False,,spp_bar,0.10568572990486852,2007-12-19 15:21:10+00:00
+21,Isolation Forest,pack_off,True,1.5833333333333333,spp_bar+torque_knm,0.11064711078321443,2007-12-20 06:39:15+00:00
+21,Isolation Forest,sensor_freeze,False,,torque_knm,0.0,2007-12-19 22:32:55+00:00
+21,Isolation Forest,torque_buildup,True,24.166666666666668,torque_knm,0.46760023517750826,2007-12-20 04:29:30+00:00
+21,Isolation Forest,sensor_spikes,False,,torque_knm,4.0,2007-12-19 17:35:55+00:00
+21,Isolation Forest,plugged_nozzle,False,,spp_bar,0.026047559989977202,2007-12-19 20:34:40+00:00
+21,Residual model + EWMA,washout,False,,spp_bar,0.10568572990486852,2007-12-19 15:21:10+00:00
+21,Residual model + EWMA,pack_off,False,,spp_bar+torque_knm,0.11064711078321443,2007-12-20 06:39:15+00:00
+21,Residual model + EWMA,sensor_freeze,False,,torque_knm,0.0,2007-12-19 22:32:55+00:00
+21,Residual model + EWMA,torque_buildup,False,,torque_knm,0.46760023517750826,2007-12-20 04:29:30+00:00
+21,Residual model + EWMA,sensor_spikes,True,7.25,torque_knm,4.0,2007-12-19 17:35:55+00:00
+21,Residual model + EWMA,plugged_nozzle,False,,spp_bar,0.026047559989977202,2007-12-19 20:34:40+00:00
+21,Sensor QC rules,washout,False,,spp_bar,0.10568572990486852,2007-12-19 15:21:10+00:00
+21,Sensor QC rules,pack_off,False,,spp_bar+torque_knm,0.11064711078321443,2007-12-20 06:39:15+00:00
+21,Sensor QC rules,sensor_freeze,False,,torque_knm,0.0,2007-12-19 22:32:55+00:00
+21,Sensor QC rules,torque_buildup,False,,torque_knm,0.46760023517750826,2007-12-20 04:29:30+00:00
+21,Sensor QC rules,sensor_spikes,False,,torque_knm,4.0,2007-12-19 17:35:55+00:00
+21,Sensor QC rules,plugged_nozzle,False,,spp_bar,0.026047559989977202,2007-12-19 20:34:40+00:00
+21,Residual + QC (full system),washout,False,,spp_bar,0.10568572990486852,2007-12-19 15:21:10+00:00
+21,Residual + QC (full system),pack_off,False,,spp_bar+torque_knm,0.11064711078321443,2007-12-20 06:39:15+00:00
+21,Residual + QC (full system),sensor_freeze,False,,torque_knm,0.0,2007-12-19 22:32:55+00:00
+21,Residual + QC (full system),torque_buildup,False,,torque_knm,0.46760023517750826,2007-12-20 04:29:30+00:00
+21,Residual + QC (full system),sensor_spikes,True,7.25,torque_knm,4.0,2007-12-19 17:35:55+00:00
+21,Residual + QC (full system),plugged_nozzle,False,,spp_bar,0.026047559989977202,2007-12-19 20:34:40+00:00
+22,Rolling z-score,pack_off,False,,spp_bar+torque_knm,0.13043535878844534,2007-12-20 03:17:25+00:00
+22,Rolling z-score,plugged_nozzle,False,,spp_bar,0.053552109126955114,2007-12-20 06:35:10+00:00
+22,Rolling z-score,sensor_spikes,False,,torque_knm,6.0,2007-12-19 20:39:40+00:00
+22,Rolling z-score,washout,False,,spp_bar,0.041289493644055514,2007-12-19 17:13:40+00:00
+22,Rolling z-score,sensor_freeze,False,,torque_knm,0.0,2007-12-19 22:34:00+00:00
+22,Rolling z-score,torque_buildup,False,,torque_knm,0.3078688302516712,2007-12-19 15:26:35+00:00
+22,Isolation Forest,pack_off,False,,spp_bar+torque_knm,0.13043535878844534,2007-12-20 03:17:25+00:00
+22,Isolation Forest,plugged_nozzle,True,5.333333333333333,spp_bar,0.053552109126955114,2007-12-20 06:35:10+00:00
+22,Isolation Forest,sensor_spikes,False,,torque_knm,6.0,2007-12-19 20:39:40+00:00
+22,Isolation Forest,washout,False,,spp_bar,0.041289493644055514,2007-12-19 17:13:40+00:00
+22,Isolation Forest,sensor_freeze,False,,torque_knm,0.0,2007-12-19 22:34:00+00:00
+22,Isolation Forest,torque_buildup,False,,torque_knm,0.3078688302516712,2007-12-19 15:26:35+00:00
+22,Residual model + EWMA,pack_off,True,3.9166666666666665,spp_bar+torque_knm,0.13043535878844534,2007-12-20 03:17:25+00:00
+22,Residual model + EWMA,plugged_nozzle,False,,spp_bar,0.053552109126955114,2007-12-20 06:35:10+00:00
+22,Residual model + EWMA,sensor_spikes,False,,torque_knm,6.0,2007-12-19 20:39:40+00:00
+22,Residual model + EWMA,washout,False,,spp_bar,0.041289493644055514,2007-12-19 17:13:40+00:00
+22,Residual model + EWMA,sensor_freeze,False,,torque_knm,0.0,2007-12-19 22:34:00+00:00
+22,Residual model + EWMA,torque_buildup,True,12.916666666666666,torque_knm,0.3078688302516712,2007-12-19 15:26:35+00:00
+22,Sensor QC rules,pack_off,False,,spp_bar+torque_knm,0.13043535878844534,2007-12-20 03:17:25+00:00
+22,Sensor QC rules,plugged_nozzle,False,,spp_bar,0.053552109126955114,2007-12-20 06:35:10+00:00
+22,Sensor QC rules,sensor_spikes,False,,torque_knm,6.0,2007-12-19 20:39:40+00:00
+22,Sensor QC rules,washout,False,,spp_bar,0.041289493644055514,2007-12-19 17:13:40+00:00
+22,Sensor QC rules,sensor_freeze,False,,torque_knm,0.0,2007-12-19 22:34:00+00:00
+22,Sensor QC rules,torque_buildup,False,,torque_knm,0.3078688302516712,2007-12-19 15:26:35+00:00
+22,Residual + QC (full system),pack_off,True,3.9166666666666665,spp_bar+torque_knm,0.13043535878844534,2007-12-20 03:17:25+00:00
+22,Residual + QC (full system),plugged_nozzle,False,,spp_bar,0.053552109126955114,2007-12-20 06:35:10+00:00
+22,Residual + QC (full system),sensor_spikes,False,,torque_knm,6.0,2007-12-19 20:39:40+00:00
+22,Residual + QC (full system),washout,False,,spp_bar,0.041289493644055514,2007-12-19 17:13:40+00:00
+22,Residual + QC (full system),sensor_freeze,False,,torque_knm,0.0,2007-12-19 22:34:00+00:00
+22,Residual + QC (full system),torque_buildup,True,12.916666666666666,torque_knm,0.3078688302516712,2007-12-19 15:26:35+00:00
+23,Rolling z-score,sensor_spikes,False,,spp_bar,5.0,2007-12-19 19:58:50+00:00
+23,Rolling z-score,plugged_nozzle,False,,spp_bar,0.09806833314320117,2007-12-19 16:57:15+00:00
+23,Rolling z-score,torque_buildup,False,,torque_knm,0.3374759440195823,2007-12-19 15:36:15+00:00
+23,Rolling z-score,washout,False,,spp_bar,0.04351480986067405,2007-12-20 06:37:15+00:00
+23,Rolling z-score,pack_off,False,,spp_bar+torque_knm,0.0932908832775588,2007-12-19 18:36:35+00:00
+23,Rolling z-score,sensor_freeze,False,,spp_bar,0.0,2007-12-20 04:35:20+00:00
+23,Isolation Forest,sensor_spikes,False,,spp_bar,5.0,2007-12-19 19:58:50+00:00
+23,Isolation Forest,plugged_nozzle,False,,spp_bar,0.09806833314320117,2007-12-19 16:57:15+00:00
+23,Isolation Forest,torque_buildup,False,,torque_knm,0.3374759440195823,2007-12-19 15:36:15+00:00
+23,Isolation Forest,washout,False,,spp_bar,0.04351480986067405,2007-12-20 06:37:15+00:00
+23,Isolation Forest,pack_off,False,,spp_bar+torque_knm,0.0932908832775588,2007-12-19 18:36:35+00:00
+23,Isolation Forest,sensor_freeze,False,,spp_bar,0.0,2007-12-20 04:35:20+00:00
+23,Residual model + EWMA,sensor_spikes,False,,spp_bar,5.0,2007-12-19 19:58:50+00:00
+23,Residual model + EWMA,plugged_nozzle,True,17.583333333333332,spp_bar,0.09806833314320117,2007-12-19 16:57:15+00:00
+23,Residual model + EWMA,torque_buildup,True,3.25,torque_knm,0.3374759440195823,2007-12-19 15:36:15+00:00
+23,Residual model + EWMA,washout,False,,spp_bar,0.04351480986067405,2007-12-20 06:37:15+00:00
+23,Residual model + EWMA,pack_off,False,,spp_bar+torque_knm,0.0932908832775588,2007-12-19 18:36:35+00:00
+23,Residual model + EWMA,sensor_freeze,False,,spp_bar,0.0,2007-12-20 04:35:20+00:00
+23,Sensor QC rules,sensor_spikes,False,,spp_bar,5.0,2007-12-19 19:58:50+00:00
+23,Sensor QC rules,plugged_nozzle,False,,spp_bar,0.09806833314320117,2007-12-19 16:57:15+00:00
+23,Sensor QC rules,torque_buildup,False,,torque_knm,0.3374759440195823,2007-12-19 15:36:15+00:00
+23,Sensor QC rules,washout,False,,spp_bar,0.04351480986067405,2007-12-20 06:37:15+00:00
+23,Sensor QC rules,pack_off,False,,spp_bar+torque_knm,0.0932908832775588,2007-12-19 18:36:35+00:00
+23,Sensor QC rules,sensor_freeze,True,2.25,spp_bar,0.0,2007-12-20 04:35:20+00:00
+23,Residual + QC (full system),sensor_spikes,False,,spp_bar,5.0,2007-12-19 19:58:50+00:00
+23,Residual + QC (full system),plugged_nozzle,True,17.583333333333332,spp_bar,0.09806833314320117,2007-12-19 16:57:15+00:00
+23,Residual + QC (full system),torque_buildup,True,3.25,torque_knm,0.3374759440195823,2007-12-19 15:36:15+00:00
+23,Residual + QC (full system),washout,False,,spp_bar,0.04351480986067405,2007-12-20 06:37:15+00:00
+23,Residual + QC (full system),pack_off,False,,spp_bar+torque_knm,0.0932908832775588,2007-12-19 18:36:35+00:00
+23,Residual + QC (full system),sensor_freeze,True,2.25,spp_bar,0.0,2007-12-20 04:35:20+00:00
+24,Rolling z-score,sensor_spikes,False,,spp_bar,3.0,2007-12-20 05:10:05+00:00
+24,Rolling z-score,plugged_nozzle,False,,spp_bar,0.0282144802372493,2007-12-19 17:19:25+00:00
+24,Rolling z-score,pack_off,False,,spp_bar+torque_knm,0.05581420859443435,2007-12-19 15:27:50+00:00
+24,Rolling z-score,torque_buildup,False,,torque_knm,0.2518348074683554,2007-12-20 06:59:15+00:00
+24,Rolling z-score,sensor_freeze,False,,torque_knm,0.0,2007-12-19 21:04:20+00:00
+24,Isolation Forest,sensor_spikes,False,,spp_bar,3.0,2007-12-20 05:10:05+00:00
+24,Isolation Forest,plugged_nozzle,False,,spp_bar,0.0282144802372493,2007-12-19 17:19:25+00:00
+24,Isolation Forest,pack_off,False,,spp_bar+torque_knm,0.05581420859443435,2007-12-19 15:27:50+00:00
+24,Isolation Forest,torque_buildup,True,18.75,torque_knm,0.2518348074683554,2007-12-20 06:59:15+00:00
+24,Isolation Forest,sensor_freeze,False,,torque_knm,0.0,2007-12-19 21:04:20+00:00
+24,Residual model + EWMA,sensor_spikes,False,,spp_bar,3.0,2007-12-20 05:10:05+00:00
+24,Residual model + EWMA,plugged_nozzle,True,23.666666666666668,spp_bar,0.0282144802372493,2007-12-19 17:19:25+00:00
+24,Residual model + EWMA,pack_off,False,,spp_bar+torque_knm,0.05581420859443435,2007-12-19 15:27:50+00:00
+24,Residual model + EWMA,torque_buildup,False,,torque_knm,0.2518348074683554,2007-12-20 06:59:15+00:00
+24,Residual model + EWMA,sensor_freeze,False,,torque_knm,0.0,2007-12-19 21:04:20+00:00
+24,Sensor QC rules,sensor_spikes,True,1.75,spp_bar,3.0,2007-12-20 05:10:05+00:00
+24,Sensor QC rules,plugged_nozzle,False,,spp_bar,0.0282144802372493,2007-12-19 17:19:25+00:00
+24,Sensor QC rules,pack_off,False,,spp_bar+torque_knm,0.05581420859443435,2007-12-19 15:27:50+00:00
+24,Sensor QC rules,torque_buildup,False,,torque_knm,0.2518348074683554,2007-12-20 06:59:15+00:00
+24,Sensor QC rules,sensor_freeze,False,,torque_knm,0.0,2007-12-19 21:04:20+00:00
+24,Residual + QC (full system),sensor_spikes,True,1.75,spp_bar,3.0,2007-12-20 05:10:05+00:00
+24,Residual + QC (full system),plugged_nozzle,True,23.666666666666668,spp_bar,0.0282144802372493,2007-12-19 17:19:25+00:00
+24,Residual + QC (full system),pack_off,False,,spp_bar+torque_knm,0.05581420859443435,2007-12-19 15:27:50+00:00
+24,Residual + QC (full system),torque_buildup,False,,torque_knm,0.2518348074683554,2007-12-20 06:59:15+00:00
+24,Residual + QC (full system),sensor_freeze,False,,torque_knm,0.0,2007-12-19 21:04:20+00:00
+25,Rolling z-score,plugged_nozzle,False,,spp_bar,0.034671926792360155,2007-12-19 21:40:30+00:00
+25,Rolling z-score,pack_off,False,,spp_bar+torque_knm,0.07512850277011476,2007-12-19 20:11:40+00:00
+25,Rolling z-score,torque_buildup,False,,torque_knm,0.4713089259288906,2007-12-19 15:34:35+00:00
+25,Rolling z-score,sensor_spikes,False,,spp_bar,4.0,2007-12-19 17:35:50+00:00
+25,Rolling z-score,washout,False,,spp_bar,0.0553968576906936,2007-12-20 04:41:45+00:00
+25,Rolling z-score,sensor_freeze,False,,torque_knm,0.0,2007-12-20 01:26:25+00:00
+25,Isolation Forest,plugged_nozzle,False,,spp_bar,0.034671926792360155,2007-12-19 21:40:30+00:00
+25,Isolation Forest,pack_off,False,,spp_bar+torque_knm,0.07512850277011476,2007-12-19 20:11:40+00:00
+25,Isolation Forest,torque_buildup,False,,torque_knm,0.4713089259288906,2007-12-19 15:34:35+00:00
+25,Isolation Forest,sensor_spikes,False,,spp_bar,4.0,2007-12-19 17:35:50+00:00
+25,Isolation Forest,washout,False,,spp_bar,0.0553968576906936,2007-12-20 04:41:45+00:00
+25,Isolation Forest,sensor_freeze,False,,torque_knm,0.0,2007-12-20 01:26:25+00:00
+25,Residual model + EWMA,plugged_nozzle,False,,spp_bar,0.034671926792360155,2007-12-19 21:40:30+00:00
+25,Residual model + EWMA,pack_off,False,,spp_bar+torque_knm,0.07512850277011476,2007-12-19 20:11:40+00:00
+25,Residual model + EWMA,torque_buildup,True,4.916666666666667,torque_knm,0.4713089259288906,2007-12-19 15:34:35+00:00
+25,Residual model + EWMA,sensor_spikes,True,6.583333333333333,spp_bar,4.0,2007-12-19 17:35:50+00:00
+25,Residual model + EWMA,washout,False,,spp_bar,0.0553968576906936,2007-12-20 04:41:45+00:00
+25,Residual model + EWMA,sensor_freeze,False,,torque_knm,0.0,2007-12-20 01:26:25+00:00
+25,Sensor QC rules,plugged_nozzle,False,,spp_bar,0.034671926792360155,2007-12-19 21:40:30+00:00
+25,Sensor QC rules,pack_off,False,,spp_bar+torque_knm,0.07512850277011476,2007-12-19 20:11:40+00:00
+25,Sensor QC rules,torque_buildup,False,,torque_knm,0.4713089259288906,2007-12-19 15:34:35+00:00
+25,Sensor QC rules,sensor_spikes,False,,spp_bar,4.0,2007-12-19 17:35:50+00:00
+25,Sensor QC rules,washout,False,,spp_bar,0.0553968576906936,2007-12-20 04:41:45+00:00
+25,Sensor QC rules,sensor_freeze,False,,torque_knm,0.0,2007-12-20 01:26:25+00:00
+25,Residual + QC (full system),plugged_nozzle,False,,spp_bar,0.034671926792360155,2007-12-19 21:40:30+00:00
+25,Residual + QC (full system),pack_off,False,,spp_bar+torque_knm,0.07512850277011476,2007-12-19 20:11:40+00:00
+25,Residual + QC (full system),torque_buildup,True,4.916666666666667,torque_knm,0.4713089259288906,2007-12-19 15:34:35+00:00
+25,Residual + QC (full system),sensor_spikes,True,6.583333333333333,spp_bar,4.0,2007-12-19 17:35:50+00:00
+25,Residual + QC (full system),washout,False,,spp_bar,0.0553968576906936,2007-12-20 04:41:45+00:00
+25,Residual + QC (full system),sensor_freeze,False,,torque_knm,0.0,2007-12-20 01:26:25+00:00
+26,Rolling z-score,washout,False,,spp_bar,0.0710406925562238,2007-12-20 06:44:45+00:00
+26,Rolling z-score,torque_buildup,False,,torque_knm,0.3201577042406603,2007-12-19 15:39:45+00:00
+26,Rolling z-score,sensor_spikes,False,,torque_knm,6.0,2007-12-19 17:12:35+00:00
+26,Rolling z-score,plugged_nozzle,False,,spp_bar,0.08999076724778225,2007-12-19 20:39:05+00:00
+26,Rolling z-score,pack_off,False,,spp_bar+torque_knm,0.08824422821850386,2007-12-20 01:03:25+00:00
+26,Rolling z-score,sensor_freeze,False,,spp_bar,0.0,2007-12-20 04:52:40+00:00
+26,Isolation Forest,washout,False,,spp_bar,0.0710406925562238,2007-12-20 06:44:45+00:00
+26,Isolation Forest,torque_buildup,False,,torque_knm,0.3201577042406603,2007-12-19 15:39:45+00:00
+26,Isolation Forest,sensor_spikes,False,,torque_knm,6.0,2007-12-19 17:12:35+00:00
+26,Isolation Forest,plugged_nozzle,False,,spp_bar,0.08999076724778225,2007-12-19 20:39:05+00:00
+26,Isolation Forest,pack_off,True,0.0,spp_bar+torque_knm,0.08824422821850386,2007-12-20 01:03:25+00:00
+26,Isolation Forest,sensor_freeze,True,3.8333333333333335,spp_bar,0.0,2007-12-20 04:52:40+00:00
+26,Residual model + EWMA,washout,True,27.25,spp_bar,0.0710406925562238,2007-12-20 06:44:45+00:00
+26,Residual model + EWMA,torque_buildup,True,0.0,torque_knm,0.3201577042406603,2007-12-19 15:39:45+00:00
+26,Residual model + EWMA,sensor_spikes,False,,torque_knm,6.0,2007-12-19 17:12:35+00:00
+26,Residual model + EWMA,plugged_nozzle,True,13.5,spp_bar,0.08999076724778225,2007-12-19 20:39:05+00:00
+26,Residual model + EWMA,pack_off,True,1.1666666666666667,spp_bar+torque_knm,0.08824422821850386,2007-12-20 01:03:25+00:00
+26,Residual model + EWMA,sensor_freeze,False,,spp_bar,0.0,2007-12-20 04:52:40+00:00
+26,Sensor QC rules,washout,False,,spp_bar,0.0710406925562238,2007-12-20 06:44:45+00:00
+26,Sensor QC rules,torque_buildup,False,,torque_knm,0.3201577042406603,2007-12-19 15:39:45+00:00
+26,Sensor QC rules,sensor_spikes,False,,torque_knm,6.0,2007-12-19 17:12:35+00:00
+26,Sensor QC rules,plugged_nozzle,False,,spp_bar,0.08999076724778225,2007-12-19 20:39:05+00:00
+26,Sensor QC rules,pack_off,False,,spp_bar+torque_knm,0.08824422821850386,2007-12-20 01:03:25+00:00
+26,Sensor QC rules,sensor_freeze,True,2.25,spp_bar,0.0,2007-12-20 04:52:40+00:00
+26,Residual + QC (full system),washout,True,27.25,spp_bar,0.0710406925562238,2007-12-20 06:44:45+00:00
+26,Residual + QC (full system),torque_buildup,True,0.0,torque_knm,0.3201577042406603,2007-12-19 15:39:45+00:00
+26,Residual + QC (full system),sensor_spikes,False,,torque_knm,6.0,2007-12-19 17:12:35+00:00
+26,Residual + QC (full system),plugged_nozzle,True,13.5,spp_bar,0.08999076724778225,2007-12-19 20:39:05+00:00
+26,Residual + QC (full system),pack_off,True,1.1666666666666667,spp_bar+torque_knm,0.08824422821850386,2007-12-20 01:03:25+00:00
+26,Residual + QC (full system),sensor_freeze,True,2.25,spp_bar,0.0,2007-12-20 04:52:40+00:00
+27,Rolling z-score,pack_off,False,,spp_bar+torque_knm,0.05387198606237702,2007-12-19 18:26:05+00:00
+27,Rolling z-score,washout,False,,spp_bar,0.05534485725079971,2007-12-19 16:48:05+00:00
+27,Rolling z-score,plugged_nozzle,False,,spp_bar,0.10035586191416608,2007-12-20 07:14:20+00:00
+27,Rolling z-score,torque_buildup,False,,torque_knm,0.20588321829481981,2007-12-19 15:23:55+00:00
+27,Rolling z-score,sensor_freeze,False,,spp_bar,0.0,2007-12-20 02:21:25+00:00
+27,Rolling z-score,sensor_spikes,False,,torque_knm,3.0,2007-12-20 04:00:35+00:00
+27,Isolation Forest,pack_off,False,,spp_bar+torque_knm,0.05387198606237702,2007-12-19 18:26:05+00:00
+27,Isolation Forest,washout,False,,spp_bar,0.05534485725079971,2007-12-19 16:48:05+00:00
+27,Isolation Forest,plugged_nozzle,True,1.8333333333333333,spp_bar,0.10035586191416608,2007-12-20 07:14:20+00:00
+27,Isolation Forest,torque_buildup,False,,torque_knm,0.20588321829481981,2007-12-19 15:23:55+00:00
+27,Isolation Forest,sensor_freeze,False,,spp_bar,0.0,2007-12-20 02:21:25+00:00
+27,Isolation Forest,sensor_spikes,True,1.0833333333333333,torque_knm,3.0,2007-12-20 04:00:35+00:00
+27,Residual model + EWMA,pack_off,False,,spp_bar+torque_knm,0.05387198606237702,2007-12-19 18:26:05+00:00
+27,Residual model + EWMA,washout,False,,spp_bar,0.05534485725079971,2007-12-19 16:48:05+00:00
+27,Residual model + EWMA,plugged_nozzle,True,12.583333333333334,spp_bar,0.10035586191416608,2007-12-20 07:14:20+00:00
+27,Residual model + EWMA,torque_buildup,True,15.583333333333334,torque_knm,0.20588321829481981,2007-12-19 15:23:55+00:00
+27,Residual model + EWMA,sensor_freeze,False,,spp_bar,0.0,2007-12-20 02:21:25+00:00
+27,Residual model + EWMA,sensor_spikes,False,,torque_knm,3.0,2007-12-20 04:00:35+00:00
+27,Sensor QC rules,pack_off,False,,spp_bar+torque_knm,0.05387198606237702,2007-12-19 18:26:05+00:00
+27,Sensor QC rules,washout,False,,spp_bar,0.05534485725079971,2007-12-19 16:48:05+00:00
+27,Sensor QC rules,plugged_nozzle,False,,spp_bar,0.10035586191416608,2007-12-20 07:14:20+00:00
+27,Sensor QC rules,torque_buildup,False,,torque_knm,0.20588321829481981,2007-12-19 15:23:55+00:00
+27,Sensor QC rules,sensor_freeze,True,2.1666666666666665,spp_bar,0.0,2007-12-20 02:21:25+00:00
+27,Sensor QC rules,sensor_spikes,False,,torque_knm,3.0,2007-12-20 04:00:35+00:00
+27,Residual + QC (full system),pack_off,False,,spp_bar+torque_knm,0.05387198606237702,2007-12-19 18:26:05+00:00
+27,Residual + QC (full system),washout,False,,spp_bar,0.05534485725079971,2007-12-19 16:48:05+00:00
+27,Residual + QC (full system),plugged_nozzle,True,12.583333333333334,spp_bar,0.10035586191416608,2007-12-20 07:14:20+00:00
+27,Residual + QC (full system),torque_buildup,True,15.583333333333334,torque_knm,0.20588321829481981,2007-12-19 15:23:55+00:00
+27,Residual + QC (full system),sensor_freeze,True,2.1666666666666665,spp_bar,0.0,2007-12-20 02:21:25+00:00
+27,Residual + QC (full system),sensor_spikes,False,,torque_knm,3.0,2007-12-20 04:00:35+00:00
+28,Rolling z-score,pack_off,False,,spp_bar+torque_knm,0.03602396727939214,2007-12-19 20:14:40+00:00
+28,Rolling z-score,sensor_freeze,False,,torque_knm,0.0,2007-12-20 04:42:40+00:00
+28,Rolling z-score,torque_buildup,False,,torque_knm,0.2223925992393322,2007-12-19 16:53:15+00:00
+28,Rolling z-score,plugged_nozzle,False,,spp_bar,0.04004803306469173,2007-12-20 06:34:45+00:00
+28,Rolling z-score,sensor_spikes,False,,spp_bar,3.0,2007-12-19 21:45:30+00:00
+28,Isolation Forest,pack_off,False,,spp_bar+torque_knm,0.03602396727939214,2007-12-19 20:14:40+00:00
+28,Isolation Forest,sensor_freeze,True,8.25,torque_knm,0.0,2007-12-20 04:42:40+00:00
+28,Isolation Forest,torque_buildup,False,,torque_knm,0.2223925992393322,2007-12-19 16:53:15+00:00
+28,Isolation Forest,plugged_nozzle,True,7.333333333333333,spp_bar,0.04004803306469173,2007-12-20 06:34:45+00:00
+28,Isolation Forest,sensor_spikes,False,,spp_bar,3.0,2007-12-19 21:45:30+00:00
+28,Residual model + EWMA,pack_off,True,0.0,spp_bar+torque_knm,0.03602396727939214,2007-12-19 20:14:40+00:00
+28,Residual model + EWMA,sensor_freeze,False,,torque_knm,0.0,2007-12-20 04:42:40+00:00
+28,Residual model + EWMA,torque_buildup,False,,torque_knm,0.2223925992393322,2007-12-19 16:53:15+00:00
+28,Residual model + EWMA,plugged_nozzle,False,,spp_bar,0.04004803306469173,2007-12-20 06:34:45+00:00
+28,Residual model + EWMA,sensor_spikes,False,,spp_bar,3.0,2007-12-19 21:45:30+00:00
+28,Sensor QC rules,pack_off,False,,spp_bar+torque_knm,0.03602396727939214,2007-12-19 20:14:40+00:00
+28,Sensor QC rules,sensor_freeze,False,,torque_knm,0.0,2007-12-20 04:42:40+00:00
+28,Sensor QC rules,torque_buildup,False,,torque_knm,0.2223925992393322,2007-12-19 16:53:15+00:00
+28,Sensor QC rules,plugged_nozzle,False,,spp_bar,0.04004803306469173,2007-12-20 06:34:45+00:00
+28,Sensor QC rules,sensor_spikes,True,1.6666666666666667,spp_bar,3.0,2007-12-19 21:45:30+00:00
+28,Residual + QC (full system),pack_off,True,0.0,spp_bar+torque_knm,0.03602396727939214,2007-12-19 20:14:40+00:00
+28,Residual + QC (full system),sensor_freeze,False,,torque_knm,0.0,2007-12-20 04:42:40+00:00
+28,Residual + QC (full system),torque_buildup,False,,torque_knm,0.2223925992393322,2007-12-19 16:53:15+00:00
+28,Residual + QC (full system),plugged_nozzle,False,,spp_bar,0.04004803306469173,2007-12-20 06:34:45+00:00
+28,Residual + QC (full system),sensor_spikes,True,1.6666666666666667,spp_bar,3.0,2007-12-19 21:45:30+00:00
+29,Rolling z-score,washout,False,,spp_bar,0.10304440979669895,2007-12-19 16:38:05+00:00
+29,Rolling z-score,torque_buildup,False,,torque_knm,0.36337212836470145,2007-12-19 20:41:15+00:00
+29,Rolling z-score,sensor_spikes,False,,torque_knm,5.0,2007-12-20 05:07:00+00:00
+29,Rolling z-score,plugged_nozzle,False,,spp_bar,0.08148103070490606,2007-12-20 06:45:00+00:00
+29,Rolling z-score,sensor_freeze,False,,torque_knm,0.0,2007-12-20 01:27:05+00:00
+29,Rolling z-score,pack_off,False,,spp_bar+torque_knm,0.05330185154959448,2007-12-19 15:26:50+00:00
+29,Isolation Forest,washout,False,,spp_bar,0.10304440979669895,2007-12-19 16:38:05+00:00
+29,Isolation Forest,torque_buildup,False,,torque_knm,0.36337212836470145,2007-12-19 20:41:15+00:00
+29,Isolation Forest,sensor_spikes,False,,torque_knm,5.0,2007-12-20 05:07:00+00:00
+29,Isolation Forest,plugged_nozzle,False,,spp_bar,0.08148103070490606,2007-12-20 06:45:00+00:00
+29,Isolation Forest,sensor_freeze,False,,torque_knm,0.0,2007-12-20 01:27:05+00:00
+29,Isolation Forest,pack_off,False,,spp_bar+torque_knm,0.05330185154959448,2007-12-19 15:26:50+00:00
+29,Residual model + EWMA,washout,False,,spp_bar,0.10304440979669895,2007-12-19 16:38:05+00:00
+29,Residual model + EWMA,torque_buildup,True,10.5,torque_knm,0.36337212836470145,2007-12-19 20:41:15+00:00
+29,Residual model + EWMA,sensor_spikes,False,,torque_knm,5.0,2007-12-20 05:07:00+00:00
+29,Residual model + EWMA,plugged_nozzle,False,,spp_bar,0.08148103070490606,2007-12-20 06:45:00+00:00
+29,Residual model + EWMA,sensor_freeze,False,,torque_knm,0.0,2007-12-20 01:27:05+00:00
+29,Residual model + EWMA,pack_off,False,,spp_bar+torque_knm,0.05330185154959448,2007-12-19 15:26:50+00:00
+29,Sensor QC rules,washout,False,,spp_bar,0.10304440979669895,2007-12-19 16:38:05+00:00
+29,Sensor QC rules,torque_buildup,False,,torque_knm,0.36337212836470145,2007-12-19 20:41:15+00:00
+29,Sensor QC rules,sensor_spikes,False,,torque_knm,5.0,2007-12-20 05:07:00+00:00
+29,Sensor QC rules,plugged_nozzle,False,,spp_bar,0.08148103070490606,2007-12-20 06:45:00+00:00
+29,Sensor QC rules,sensor_freeze,False,,torque_knm,0.0,2007-12-20 01:27:05+00:00
+29,Sensor QC rules,pack_off,False,,spp_bar+torque_knm,0.05330185154959448,2007-12-19 15:26:50+00:00
+29,Residual + QC (full system),washout,False,,spp_bar,0.10304440979669895,2007-12-19 16:38:05+00:00
+29,Residual + QC (full system),torque_buildup,True,10.5,torque_knm,0.36337212836470145,2007-12-19 20:41:15+00:00
+29,Residual + QC (full system),sensor_spikes,False,,torque_knm,5.0,2007-12-20 05:07:00+00:00
+29,Residual + QC (full system),plugged_nozzle,False,,spp_bar,0.08148103070490606,2007-12-20 06:45:00+00:00
+29,Residual + QC (full system),sensor_freeze,False,,torque_knm,0.0,2007-12-20 01:27:05+00:00
+29,Residual + QC (full system),pack_off,False,,spp_bar+torque_knm,0.05330185154959448,2007-12-19 15:26:50+00:00

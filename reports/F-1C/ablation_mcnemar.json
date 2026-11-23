@@ -1,0 +1,17 @@
+{
+  "no_exclusion": {
+    "caught_only_by_full_method": 19,
+    "caught_only_by_ablation": 0,
+    "mcnemar_exact_p": 3.8e-06
+  },
+  "no_downlink_mask": {
+    "caught_only_by_full_method": 68,
+    "caught_only_by_ablation": 8,
+    "mcnemar_exact_p": 5.6e-13
+  },
+  "no_op_guard": {
+    "caught_only_by_full_method": 79,
+    "caught_only_by_ablation": 0,
+    "mcnemar_exact_p": 3.3e-24
+  }
+}

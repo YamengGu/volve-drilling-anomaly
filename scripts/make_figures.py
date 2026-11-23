@@ -13,9 +13,13 @@ sys.path.insert(0, str(ROOT / "src"))
 sys.path.insert(0, str(ROOT / "scripts"))
 
 from run_benchmark import (  # noqa: E402
-    KNOWN_REAL_FAULTS, PERSIST, calibrate_threshold, drilling_hours, known_fault_mask,
-    split_periods, within,
+    KNOWN_REAL_FAULTS,
+    PERSIST,
+    known_fault_mask,
+    split_periods,
+    within,
 )
+
 from volve_anomaly import plots  # noqa: E402
 from volve_anomaly.data import load_messages, load_well  # noqa: E402
 from volve_anomaly.detectors import ResidualEWMA, SensorQC  # noqa: E402
@@ -33,7 +37,7 @@ def main():
     df["downlink"] = downlink_mask(df, eps)
     df["known_fault"] = known_fault_mask(df.index)
     msgs = load_messages(ROOT / "data" / "raw" / "F-1C_messages.json")
-    bench = json.loads((ROOT / "reports" / "benchmark.json").read_text())
+    bench = json.loads((ROOT / "reports" / "F-1C" / "benchmark.json").read_text())
     warm, cal, test = split_periods(df)
 
     # 1. downlinks vs driller log, one stand
@@ -43,7 +47,7 @@ def main():
     # 2. the real frozen-SPP fault
     qc = SensorQC().fit(df[df.index < cal[1]])
     qc_alarms = alarms_from_score(qc.score(df), 0.5, 1)
-    a, b, _ = KNOWN_REAL_FAULTS[0]
+    a, b, _ = KNOWN_REAL_FAULTS["F-1C"][0]
     a, b = pd.Timestamp(a, tz="UTC"), pd.Timestamp(b, tz="UTC")
     hit = qc_alarms[(qc_alarms.start <= b) & (qc_alarms.end >= a)]
     same = df.spp_bar.diff().abs() < 1e-9
@@ -82,10 +86,23 @@ def main():
     # 4-5. benchmark summaries
     recall = pd.DataFrame(bench["recall_pct"]).T
     plots.plot_recall_table(recall, FIG / "04_recall_by_fault_type.png")
-    events = pd.read_csv(ROOT / "reports" / "benchmark_events.csv")
+    events = pd.read_csv(ROOT / "reports" / "F-1C" / "benchmark_events.csv")
     size_rng = {"washout": (0.03, 0.15), "pack_off": (0.03, 0.15),
                 "plugged_nozzle": (0.02, 0.12), "torque_buildup": (0.10, 0.50)}
     plots.plot_recall_by_size(events, "Residual model + EWMA", size_rng, FIG / "05_recall_by_size.png")
+
+    # 6. ablation with 95% CIs
+    abl = {}
+    for name, label in [("none", "Full method"), ("no_exclusion", "No anomaly exclusion in refits"),
+                        ("no_downlink_mask", "No downlink recognition"),
+                        ("no_op_guard", "No operating-point guard")]:
+        p = ROOT / "reports" / "F-1C" / ("benchmark.json" if name == "none" else f"ablation_{name}/benchmark.json")
+        if p.exists():
+            b = json.loads(p.read_text())
+            k = "Residual + QC (full system)"
+            abl[label] = (b["recall_pct"][k]["overall"], b["recall_95ci_wilson"][k]["overall"],
+                          b["false_alarms_per_12h_clean_test"][k])
+    plots.plot_ablation(abl, FIG / "06_ablation.png")
 
     # Real-data alarm review: every alarm the full system raises on clean data
     s = det.score(df)

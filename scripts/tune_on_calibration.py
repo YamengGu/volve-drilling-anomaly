@@ -17,8 +17,8 @@ import pandas as pd
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
 sys.path.insert(0, str(ROOT / "scripts"))
-from run_benchmark import (calibrate_threshold, drilling_hours, known_fault_mask,  # noqa: E402
-                           split_periods, within)
+from run_benchmark import calibrate_threshold, drilling_hours, known_fault_mask, split_periods, within  # noqa: E402
+
 from volve_anomaly.data import load_well  # noqa: E402
 from volve_anomaly.detectors import ResidualEWMA  # noqa: E402
 from volve_anomaly.downlink import detect_downlinks, downlink_mask  # noqa: E402
