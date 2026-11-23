@@ -1,0 +1,62 @@
+{
+  "3h,10min,4": {
+    "recall": 0.507,
+    "by_kind": {
+      "pack_off": 0.45,
+      "plugged_nozzle": 0.6,
+      "torque_buildup": 0.32,
+      "washout": 0.69
+    },
+    "n_events": 75
+  },
+  "1h,10min,4": {
+    "recall": 0.387,
+    "by_kind": {
+      "pack_off": 0.3,
+      "plugged_nozzle": 0.45,
+      "torque_buildup": 0.16,
+      "washout": 0.69
+    },
+    "n_events": 75
+  },
+  "1h,10min,none": {
+    "recall": 0.48,
+    "by_kind": {
+      "pack_off": 0.4,
+      "plugged_nozzle": 0.6,
+      "torque_buildup": 0.16,
+      "washout": 0.81
+    },
+    "n_events": 75
+  },
+  "3h,10min,none": {
+    "recall": 0.227,
+    "by_kind": {
+      "pack_off": 0.05,
+      "plugged_nozzle": 0.25,
+      "torque_buildup": 0.16,
+      "washout": 0.5
+    },
+    "n_events": 75
+  },
+  "3h,30min,4": {
+    "recall": 0.613,
+    "by_kind": {
+      "pack_off": 0.7,
+      "plugged_nozzle": 0.75,
+      "torque_buildup": 0.26,
+      "washout": 0.75
+    },
+    "n_events": 75
+  },
+  "3h,30min,none": {
+    "recall": 0.173,
+    "by_kind": {
+      "pack_off": 0.1,
+      "plugged_nozzle": 0.2,
+      "torque_buildup": 0.05,
+      "washout": 0.38
+    },
+    "n_events": 75
+  }
+}

@@ -1,0 +1,207 @@
+{
+  "data": {
+    "well": "NO 15/9-F-1 C",
+    "steady_drilling_hours_total": 46.6,
+    "calibration_hours": 19.4,
+    "test_hours": 23.7,
+    "calibration_period": [
+      "2013-08-23 03:35:30+00:00",
+      "2013-08-24 06:31:45+00:00"
+    ],
+    "test_period": [
+      "2013-08-24 06:31:45+00:00",
+      "2013-08-25 13:15:45+00:00"
+    ]
+  },
+  "downlink_detection_vs_driller_log": {
+    "episodes_detected": 53,
+    "episodes_with_DLK_message_within_15min": 49,
+    "DLK_messages_in_period": 56,
+    "DLK_messages_with_detected_episode": 49,
+    "precision_vs_log": 0.925,
+    "recall_vs_log": 0.875
+  },
+  "false_alarm_budget_per_12h": 1.0,
+  "thresholds": {
+    "Rolling z-score": 5.8475,
+    "Isolation Forest": 0.6002,
+    "Residual model + EWMA": 1.1104,
+    "Sensor QC rules": 0.5,
+    "Residual + QC (full system)": 1.0
+  },
+  "trials": 30,
+  "recall_pct": {
+    "Rolling z-score": {
+      "washout": 3.0,
+      "pack_off": 0.0,
+      "plugged_nozzle": 3.0,
+      "torque_buildup": 13.0,
+      "sensor_freeze": 3.0,
+      "sensor_spikes": 10.0,
+      "overall": 5.6
+    },
+    "Isolation Forest": {
+      "washout": 0.0,
+      "pack_off": 0.0,
+      "plugged_nozzle": 0.0,
+      "torque_buildup": 0.0,
+      "sensor_freeze": 0.0,
+      "sensor_spikes": 0.0,
+      "overall": 0.0
+    },
+    "Residual model + EWMA": {
+      "washout": 77.0,
+      "pack_off": 67.0,
+      "plugged_nozzle": 83.0,
+      "torque_buildup": 60.0,
+      "sensor_freeze": 13.0,
+      "sensor_spikes": 7.0,
+      "overall": 51.1
+    },
+    "Sensor QC rules": {
+      "washout": 0.0,
+      "pack_off": 0.0,
+      "plugged_nozzle": 0.0,
+      "torque_buildup": 0.0,
+      "sensor_freeze": 100.0,
+      "sensor_spikes": 33.0,
+      "overall": 22.2
+    },
+    "Residual + QC (full system)": {
+      "washout": 77.0,
+      "pack_off": 67.0,
+      "plugged_nozzle": 83.0,
+      "torque_buildup": 60.0,
+      "sensor_freeze": 100.0,
+      "sensor_spikes": 37.0,
+      "overall": 70.6
+    }
+  },
+  "process_fault_recall_by_size_pct": {
+    "Rolling z-score": {
+      "small": 7.0,
+      "medium": 3.0,
+      "large": 5.0
+    },
+    "Isolation Forest": {
+      "small": 0.0,
+      "medium": 0.0,
+      "large": 0.0
+    },
+    "Residual model + EWMA": {
+      "small": 33.0,
+      "medium": 95.0,
+      "large": 90.0
+    },
+    "Sensor QC rules": {
+      "small": 0.0,
+      "medium": 0.0,
+      "large": 0.0
+    },
+    "Residual + QC (full system)": {
+      "small": 33.0,
+      "medium": 95.0,
+      "large": 90.0
+    }
+  },
+  "size_bins": {
+    "washout": [
+      "3%-7%",
+      "7%-11%",
+      "11%-15%"
+    ],
+    "pack_off": [
+      "3%-7%",
+      "7%-11%",
+      "11%-15%"
+    ],
+    "plugged_nozzle": [
+      "2%-5%",
+      "5%-9%",
+      "9%-12%"
+    ],
+    "torque_buildup": [
+      "10%-23%",
+      "23%-37%",
+      "37%-50%"
+    ]
+  },
+  "median_delay_min": {
+    "Rolling z-score": {
+      "washout": 0.0,
+      "pack_off": NaN,
+      "plugged_nozzle": 0.0,
+      "torque_buildup": 0.0,
+      "sensor_freeze": 0.0,
+      "sensor_spikes": 0.5
+    },
+    "Isolation Forest": {
+      "washout": NaN,
+      "pack_off": NaN,
+      "plugged_nozzle": NaN,
+      "torque_buildup": NaN,
+      "sensor_freeze": NaN,
+      "sensor_spikes": NaN
+    },
+    "Residual model + EWMA": {
+      "washout": 13.8,
+      "pack_off": 2.9,
+      "plugged_nozzle": 3.2,
+      "torque_buildup": 12.8,
+      "sensor_freeze": 2.9,
+      "sensor_spikes": 3.2
+    },
+    "Sensor QC rules": {
+      "washout": NaN,
+      "pack_off": NaN,
+      "plugged_nozzle": NaN,
+      "torque_buildup": NaN,
+      "sensor_freeze": 2.2,
+      "sensor_spikes": 1.5
+    },
+    "Residual + QC (full system)": {
+      "washout": 13.8,
+      "pack_off": 2.9,
+      "plugged_nozzle": 3.2,
+      "torque_buildup": 12.8,
+      "sensor_freeze": 2.2,
+      "sensor_spikes": 1.4
+    }
+  },
+  "false_alarms_per_12h_during_trials": {
+    "Rolling z-score": 0.39,
+    "Isolation Forest": 0.0,
+    "Residual model + EWMA": 1.15,
+    "Sensor QC rules": 0.0,
+    "Residual + QC (full system)": 1.15
+  },
+  "false_alarms_per_12h_clean_test": {
+    "Rolling z-score": 0.51,
+    "Isolation Forest": 0.0,
+    "Residual model + EWMA": 1.52,
+    "Sensor QC rules": 0.0,
+    "Residual + QC (full system)": 1.52
+  },
+  "false_alarms_per_12h_clean_test_if_downlinks_not_recognised": {
+    "Rolling z-score": 2.0,
+    "Isolation Forest": 0.0,
+    "Residual model + EWMA": 8.6
+  },
+  "real_frozen_spp_fault_first_alarm": {
+    "Rolling z-score": {
+      "SPP sensor frozen": "2013-08-25 06:19:15+00:00"
+    },
+    "Isolation Forest": {
+      "SPP sensor frozen": "2013-08-25 06:19:00+00:00"
+    },
+    "Residual model + EWMA": {
+      "SPP sensor frozen": null
+    },
+    "Sensor QC rules": {
+      "SPP sensor frozen": "2013-08-25 05:44:00+00:00"
+    },
+    "Residual + QC (full system)": {
+      "SPP sensor frozen": "2013-08-25 05:44:00+00:00"
+    }
+  }
+}
